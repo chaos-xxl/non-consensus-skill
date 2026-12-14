@@ -29,6 +29,24 @@ It does not teach contrarianism. It puts a claim through a checkup: non-consensu
 
 None of these confer an edge. Telling them apart takes a procedure, not a sharper instinct.
 
+## When to use it
+
+It earns its keep at the moment **a judgment has to be settled against reality**:
+
+- You hold a view the mainstream rejects, and acting on it costs money, time, a job, or reputation
+- Someone is selling you a "non-consensus" story and you have to decide whether to follow
+- A team has argued for weeks, both sides have examples, and neither can move the other
+- You want to publish a conclusion nobody has made, but aren't sure the evidence carries it
+- You're post-mortem-ing a judgment that failed and need to know whether the error was factual, mechanical, temporal, or scoping
+- You need to fence a claim so it doesn't fall apart under three questions in a review
+
+Where it fits poorly:
+
+- Finding a new direction — it audits judgments, it doesn't do reconnaissance
+- Getting support — it trades encouragement for conditions and costs
+- Execution questions: given a goal, find a method. The framework has nothing to add
+- Not enough material yet — it will say so plainly. That's not evasion
+
 ## How it judges
 
 **Two gates.**
@@ -119,14 +137,14 @@ It routes to one of five modes on its own: discovery, audit, reframe, decision, 
 
 ```
 skills/non-consensus/
-├── SKILL.md                       # entry: nine hard rules, routing, five modes, Claim Packet, self-check
+├── SKILL.md                       # entry: ten hard rules, routing, triage, five modes, Claim Packet, grades
 └── references/
     ├── concepts.md                # four variables, two gates, four layers of consensus, steelmanning
     ├── lifecycle-and-sources.md   # six stages, four core sources, five extended sources
     ├── discovery.md               # Step 0–5, twelve anomaly scans, twelve reframing operators
-    ├── validation.md              # evidence levels, fact/inference ledger, triangulation, distribution audit
+    ├── validation.md              # evidence levels, fact/inference ledger, fact status labels, triangulation, distribution audit
     ├── pseudo-consensus.md        # fifteen types of fake non-consensus, eight sources of self-deception
-    ├── grading.md                 # six hard gates, seven-dimension weak-link scoring, five ways to be right and lose
+    ├── grading.md                 # six hard gates, weak-link scoring, four grades, five ways to be right and lose, upgrade path
     └── output-protocols.md        # output formats per mode, expression order, phrasings to avoid
 ```
 
@@ -139,6 +157,9 @@ skills/non-consensus/
 3. **Evidence is judged per claim.** The same earnings report is A-grade evidence for "what happened" and C-grade at best for "why it happened."
 4. **Counter-evidence first.** Look for the strongest alternative explanation before collecting support. If you can't say how you might be wrong, you don't have a judgment yet.
 5. **Output is downstream of truth.** A writing preference cannot revise the assessment — an article needing a conclusion doesn't upgrade a C-grade guess to an A-grade finding.
+6. **External facts carry a status.** Verified, unverified, and unknown are written separately. Model memory is not verification, and neither is a confident user.
+7. **Triage before analysis.** Trade-offs, execution questions and thin material don't get the framework — say plainly that this isn't a non-consensus question.
+8. **B-grade is not failure.** Most good work happens at B-grade: reversible, capped, flip-condition experiments rather than waiting for A. Waiting for A usually means missing the window.
 
 ## Composition
 
