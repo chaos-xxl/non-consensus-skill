@@ -1,0 +1,67 @@
+<svg width="1280" height="508" viewBox="0 0 1280 508" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#16181D" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B0C0F" stop-opacity="0.15"/>
+      <stop offset="0.42" stop-color="#0B0C0F" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0B0C0F" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8B44A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#E8B44A" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="508" fill="#0B0C0F"/>
+  <rect width="1280" height="508" fill="url(#grid)"/>
+  <rect width="1280" height="508" fill="url(#fade)"/>
+
+  <g transform="translate(0,-32)">
+    <!-- 左：标题 -->
+    <text x="80" y="140" font-family="'SF Mono','JetBrains Mono',ui-monospace,Menlo,monospace" font-size="12.5" letter-spacing="3" fill="#6E6C66">SKILL · METHODOLOGY</text>
+
+    <text x="78" y="230" font-family="'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-0.5" fill="#F4F2ED">Non-Consensus</text>
+
+    <text x="84" y="266" font-family="'SF Mono','JetBrains Mono',ui-monospace,Menlo,monospace" font-size="12" letter-spacing="5" fill="#8A8880">A JUDGMENT, NOT A STANCE</text>
+
+    <line x1="80" y1="300" x2="486" y2="300" stroke="#26282E" stroke-width="1"/>
+
+    <text x="80" y="344" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18.5" fill="#C9C6BE">Relative to whom, as of when, under what conditions</text>
+    <text x="80" y="370" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18.5" fill="#C9C6BE">— and what would prove it wrong.</text>
+
+    <text x="80" y="402" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#7B7872">Find it, audit it, reframe it, or admit that it doesn't hold.</text>
+
+    <!-- 左下：两道门 -->
+    <text x="80" y="442" font-family="'SF Mono','JetBrains Mono',ui-monospace,Menlo,monospace" font-size="10.5" letter-spacing="2.2" fill="#55534F">TWO GATES</text>
+
+    <text x="80" y="476" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#A7A49D">Distribution</text>
+    <text x="176" y="476" font-family="'SF Mono',ui-monospace,monospace" font-size="14" fill="#E8B44A">×</text>
+    <text x="202" y="476" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#A7A49D">Truth</text>
+    <text x="254" y="476" font-family="'SF Mono',ui-monospace,monospace" font-size="14" fill="#55534F">→</text>
+    <text x="282" y="476" font-family="'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#6E6C66">only an entry ticket</text>
+
+    <!-- 右：四象限 -->
+    <text x="954" y="142" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="12.5" letter-spacing="1" fill="#6E6C66">Consensus</text>
+    <text x="1120" y="142" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="12.5" letter-spacing="1" fill="#6E6C66">Non-consensus</text>
+
+    <text x="864" y="224" text-anchor="end" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="12.5" fill="#6E6C66">Correct</text>
+    <text x="864" y="358" text-anchor="end" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="12.5" fill="#6E6C66">Wrong</text>
+
+    <rect x="876" y="158" width="156" height="124" rx="3" fill="#0F1115" stroke="#22252B"/>
+    <text x="954" y="224" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="13.5" fill="#7E7B75">Execution edge</text>
+
+    <rect x="1042" y="158" width="156" height="124" rx="3" fill="url(#warm)" stroke="#E8B44A" stroke-width="1.2"/>
+    <text x="1120" y="216" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="15" font-weight="500" fill="#F0C674">Cognitive edge</text>
+    <text x="1120" y="238" text-anchor="middle" font-family="'SF Mono',ui-monospace,monospace" font-size="10" letter-spacing="1.2" fill="#A98B4E">THE ASSET</text>
+
+    <rect x="876" y="292" width="156" height="124" rx="3" fill="#0F1115" stroke="#22252B"/>
+    <text x="954" y="358" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="13.5" fill="#7E7B75">Wrong together</text>
+
+    <rect x="1042" y="292" width="156" height="124" rx="3" fill="#0F1115" stroke="#22252B"/>
+    <text x="1120" y="358" text-anchor="middle" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="13.5" fill="#7E7B75">Wrong, alone</text>
+
+    <text x="1198" y="446" text-anchor="end" font-family="'SF Pro Text','Helvetica Neue',sans-serif" font-size="11.5" fill="#5F5D58">Most claims of non-consensus land bottom-right.</text>
+  </g>
+</svg>

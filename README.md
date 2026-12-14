@@ -7,6 +7,8 @@
   <img src="https://img.shields.io/badge/lang-zh--CN-E8B44A?style=flat-square" alt="Language">
 </p>
 
+**中文** · [English](README.en.md)
+
 # 非共识
 
 一个用来判断「非共识」的 skill。
