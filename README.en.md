@@ -173,7 +173,7 @@ non-consensus-skill/
 ├── CHANGELOG.md
 ├── skills/non-consensus/          # Chinese, the source of truth
 │   ├── SKILL.md                   # entry: 11 hard rules, routing, triage, five modes, Lite/Deep output, grades, upgrade path
-│   └── references/
+│   ├── references/
 │       ├── examples.md            # four canonical output shapes: reject, reframe, B-grade, zero result
 │       ├── concepts.md            # four variables, two gates, layers of consensus, steelmanning, adjacent concepts
 │       ├── lifecycle-and-sources.md  # six stages, four core sources, five extended sources
@@ -182,6 +182,7 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # fifteen types of fake non-consensus, eight sources of self-deception
 │       ├── grading.md             # six gates, weak-link scoring, four grades, upgrade path and stop conditions
 │       └── output-protocols.md    # output per mode, full checklist, rewrite-increment rule, organizational settings
+│   └── lenses/                    # scene lenses: equity / career / application — parameters only
 ├── skills/non-consensus-en/       # English translation, same eight references
 │   ├── SKILL.md
 │   └── references/

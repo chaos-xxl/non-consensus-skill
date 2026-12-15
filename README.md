@@ -168,7 +168,7 @@ non-consensus-skill/
 ├── CHANGELOG.md
 ├── skills/non-consensus/          # 中文版，源
 │   ├── SKILL.md                   # 入口：十一条硬规则、深度路由、前置分流、五种模式、Lite/Deep 输出、等级与升级路径
-│   └── references/
+│   ├── references/
 │       ├── examples.md            # 四段标准输出形状：驳回、重构、给 B 级、零结论
 │       ├── concepts.md            # 概念界定：四变量、两道门、共识四层、钢人化、与相邻概念的区别
 │       ├── lifecycle-and-sources.md  # 生命周期六阶段、四种核心来源、五种扩展来源
@@ -177,6 +177,7 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # 十五种伪非共识、八种自欺来源、社会激励
 │       ├── grading.md             # 六道硬门槛、七维弱链、四个等级、升级路径与停止条件
 │       └── output-protocols.md    # 各模式输出、完整十五条自检、改写增量规则、组织场景
+│   └── lenses/                    # 场景镜片：equity / career / application，只放参数
 ├── skills/non-consensus-en/       # 英文版译本，八个 references 结构一一对应
 │   ├── SKILL.md
 │   └── references/
