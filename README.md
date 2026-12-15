@@ -11,9 +11,21 @@
 
 # 非共识
 
-一个用来判断「非共识」的 skill。
+**在你押上资源之前，审一遍这个判断。**
 
-它不教人唱反调。它做的事是给一个观点做体检：相对谁非共识、截至何时、在什么条件下成立、证据够不够、如果成立会改变什么、什么事实会让它失败。
+它不教人唱反调。它给一个观点做体检：相对谁非共识、截至何时、在什么条件下成立、证据够不够、如果成立会改变什么、什么事实会让它失败。
+
+## 30 秒
+
+<img src="assets/demo-zh.gif" alt="演示：用户请它打磨汇报话术，它的第一句是这句话撑不住" width="100%">
+
+同一句请求，两种回答：
+
+| | 普通回答会给 | 这里给的 |
+|---|---|---|
+| 第一句 | "通用 agent 是趋势，可以从这三点讲……" | "要修的不是说服力，是它撑不撑得住。" |
+| 拿到的东西 | 一段更好的论证 | 一个更准的命题，加一条会让你改口的判据 |
+| 三个月后 | 会上被追问散架 | 有一个能拿数据复核的判断 |
 
 ## 为什么需要它
 
@@ -82,7 +94,16 @@
 
 ## 安装
 
-**Claude Code / Claude 桌面版**
+**作为 plugin（一行命令）**
+
+```
+/plugin marketplace add chaos-xxl/non-consensus-skill
+/plugin install non-consensus@chaos-skills
+```
+
+装的是中文版。英文环境把下面手动方式里的路径换成 `skills/non-consensus-en`。
+
+**手动安装 · Claude Code / 桌面版**
 
 ```bash
 git clone https://github.com/chaos-xxl/non-consensus-skill.git
@@ -101,6 +122,14 @@ cp -r non-consensus-skill/skills/non-consensus ~/.kiro/skills/
 ```
 
 习惯 steering 的话，把 `SKILL.md` 存成 `~/.kiro/steering/non-consensus.md`，在聊天里用 `#non-consensus` 引用。
+
+## 想先看看再装
+
+不用安装，直接读这几个文件就能判断值不值得装：
+
+- [SKILL.md](skills/non-consensus/SKILL.md) —— 十一条硬规则和前置分流，约 170 行
+- [references/examples.md](skills/non-consensus/references/examples.md) —— 四段完整输出示范，最接近实际效果
+- [evals/cases.md](evals/cases.md) —— 九个回归用例，写清了什么算合格、什么算失败
 
 ## 用法
 
@@ -132,6 +161,9 @@ cp -r non-consensus-skill/skills/non-consensus ~/.kiro/skills/
 
 ```
 non-consensus-skill/
+├── .claude-plugin/                # plugin 与 marketplace 清单
+├── assets/                        # hero、生命周期图、两张演示动图
+├── CHANGELOG.md
 ├── skills/non-consensus/          # 中文版，源
 │   ├── SKILL.md                   # 入口：十一条硬规则、深度路由、前置分流、五种模式、Lite/Deep 输出、等级与升级路径
 │   └── references/

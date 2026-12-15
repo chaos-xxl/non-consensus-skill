@@ -11,9 +11,21 @@
 
 # Non-Consensus
 
-A skill for deciding whether a claim is actually non-consensus.
+**Audit a judgment before you bet on it.**
 
 It does not teach contrarianism. It puts a claim through a checkup: non-consensus relative to whom, as of when, under what conditions, backed by what evidence, changing what decision, and what fact would prove it wrong.
+
+## 30 seconds
+
+<img src="assets/demo-en.gif" alt="Demo: asked to sharpen a pitch, the first line says the sentence doesn't hold up" width="100%">
+
+One request, two answers:
+
+| | A generic answer | This skill |
+|---|---|---|
+| First line | "General agents are the trend — here are three points…" | "What needs fixing isn't the persuasiveness. It's whether the sentence holds up." |
+| What you get | A better argument | A sharper claim, plus a criterion that would make you change your mind |
+| In three months | It falls apart under follow-up questions | You have a judgment you can check against data |
 
 ## Why this exists
 
@@ -86,7 +98,16 @@ Limits are more useful than capabilities.
 
 ## Install
 
-**Claude Code / Claude desktop**
+**As a plugin (one line)**
+
+```
+/plugin marketplace add chaos-xxl/non-consensus-skill
+/plugin install non-consensus@chaos-skills
+```
+
+That installs the Chinese edition. For English, use the manual path below with `skills/non-consensus-en`.
+
+**Manual · Claude Code / desktop**
 
 ```bash
 git clone https://github.com/chaos-xxl/non-consensus-skill.git
@@ -105,6 +126,14 @@ cp -r non-consensus-skill/skills/non-consensus-en ~/.kiro/skills/
 If you prefer steering files, save `SKILL.md` as `~/.kiro/steering/non-consensus.md` and reference it with `#non-consensus`.
 
 > Working in Chinese? Install `skills/non-consensus` instead. Same methodology, and the Chinese version is the source of truth — the English one is a faithful translation of it.
+
+## Read before installing
+
+Nothing to install to judge whether it's worth installing:
+
+- [SKILL.md](skills/non-consensus-en/SKILL.md) — 11 hard rules and the triage, about 170 lines
+- [references/examples.md](skills/non-consensus-en/references/examples.md) — four full worked outputs, the closest thing to what you'd actually get
+- [evals/cases.md](evals/cases.md) — nine regression cases, with what passes and what fails spelled out
 
 ## Usage
 
@@ -137,6 +166,9 @@ It routes to one of five modes on its own: discovery, audit, reframe, decision, 
 
 ```
 non-consensus-skill/
+├── .claude-plugin/                # plugin and marketplace manifests
+├── assets/                        # hero, lifecycle, two demo GIFs
+├── CHANGELOG.md
 ├── skills/non-consensus/          # Chinese, the source of truth
 │   ├── SKILL.md                   # entry: 11 hard rules, routing, triage, five modes, Lite/Deep output, grades, upgrade path
 │   └── references/

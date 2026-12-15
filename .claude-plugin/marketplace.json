@@ -1,0 +1,15 @@
+{
+  "name": "chaos-skills",
+  "owner": {
+    "name": "Chaos Xue",
+    "url": "https://github.com/chaos-xxl"
+  },
+  "plugins": [
+    {
+      "name": "non-consensus",
+      "source": "./",
+      "description": "Audit a judgment before you bet on it: decide whether a claim is really non-consensus, then turn it into something testable.",
+      "version": "1.3.0"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "non-consensus",
+  "description": "Audit a judgment before you bet on it: decide whether a claim is really non-consensus, then turn it into something testable.",
+  "version": "1.3.0",
+  "author": {
+    "name": "Chaos Xue",
+    "url": "https://github.com/chaos-xxl"
+  },
+  "homepage": "https://github.com/chaos-xxl/non-consensus-skill",
+  "repository": "https://github.com/chaos-xxl/non-consensus-skill",
+  "license": "MIT",
+  "keywords": [
+    "skill",
+    "decision-making",
+    "judgment",
+    "methodology",
+    "non-consensus"
+  ]
+}
