@@ -136,19 +136,24 @@ It routes to one of five modes on its own: discovery, audit, reframe, decision, 
 ## What's inside
 
 ```
-skills/non-consensus/
-├── SKILL.md                       # entry: ten hard rules, routing, triage, five modes, Claim Packet, grades
-└── references/
-    ├── concepts.md                # four variables, two gates, four layers of consensus, steelmanning
-    ├── lifecycle-and-sources.md   # six stages, four core sources, five extended sources
-    ├── discovery.md               # Step 0–5, twelve anomaly scans, twelve reframing operators
-    ├── validation.md              # evidence levels, fact/inference ledger, fact status labels, triangulation, distribution audit
-    ├── pseudo-consensus.md        # fifteen types of fake non-consensus, eight sources of self-deception
-    ├── grading.md                 # six hard gates, weak-link scoring, four grades, five ways to be right and lose, upgrade path
-    └── output-protocols.md        # output formats per mode, expression order, phrasings to avoid
+non-consensus-skill/
+├── skills/non-consensus/
+│   ├── SKILL.md                   # entry: 11 hard rules, routing, triage, five modes, Lite/Deep output, grades, upgrade path
+│   └── references/
+│       ├── examples.md            # four canonical output shapes: reject, reframe, B-grade, zero result
+│       ├── concepts.md            # four variables, two gates, layers of consensus, steelmanning, adjacent concepts
+│       ├── lifecycle-and-sources.md  # six stages, four core sources, five extended sources
+│       ├── discovery.md           # Step 0–5, twelve anomaly scans, twelve reframing operators
+│       ├── validation.md          # evidence levels, fact/inference ledger, fact status labels, distribution audit
+│       ├── pseudo-consensus.md    # fifteen types of fake non-consensus, eight sources of self-deception
+│       ├── grading.md             # six gates, weak-link scoring, four grades, upgrade path and stop conditions
+│       └── output-protocols.md    # output per mode, full checklist, rewrite-increment rule, organizational settings
+└── evals/cases.md                 # nine regression cases, including two where the framework must not be used
 ```
 
-`SKILL.md` is the entry point at roughly 130 lines; `references/` is read on demand. Triggering the skill doesn't pull an 800-line methodology into context.
+`SKILL.md` is the entry point at roughly 170 lines; `references/` is read on demand. Triggering the skill doesn't pull an 800-line methodology into context.
+
+`evals/` never runs at use time. It exists so a change to the skill can be checked for regression: nine cases, each pass or fail, no partial credit.
 
 ## Design principles
 
@@ -160,6 +165,7 @@ skills/non-consensus/
 6. **External facts carry a status.** Verified, unverified, and unknown are written separately. Model memory is not verification, and neither is a confident user.
 7. **Triage before analysis.** Trade-offs, execution questions and thin material don't get the framework — say plainly that this isn't a non-consensus question.
 8. **B-grade is not failure.** Most good work happens at B-grade: reversible, capped, flip-condition experiments rather than waiting for A. Waiting for A usually means missing the window.
+9. **Rewrites must justify themselves.** If you restate a claim, say what testable content the new version adds — a boundary, an observable consequence, or a failure condition. If you can't name one, don't rewrite it.
 
 ## Composition
 
