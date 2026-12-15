@@ -60,7 +60,6 @@ description: 判断一个观点是否真的是"非共识"，并从材料中发�
 | 场景 | 镜片 | 该场景的"价格读数"是什么 |
 |---|---|---|
 | 二级市场持仓 | `lenses/equity.md` | 估值分位、产品新发与资金流 |
-| 职业路径 | `lenses/career.md` | 岗位需求、薪资分布、转换成本 |
 | 志愿填报 | `lenses/application.md` | 录取位次、招生计划变动、转专业与保研比例 |
 
 镜片只提供参数——该场景的读数怎么取、证据成本、代价与可逆性、窗口、本场景特有的伪非共识、红线——不提供领域知识。镜片里出现具体标的、学校、分数线或行业结论，视为写错。
@@ -165,7 +164,7 @@ Lite 模式只跑这五条，答不上来就不要交结论：
 | `references/pseudo-consensus.md` | 怀疑这是伪非共识，或需要诊断自己为什么会误判 |
 | `references/grading.md` | 需要给候选分级、判断能否升级、决定是否值得投入 |
 | `references/output-protocols.md` | 各模式输出格式、完整十五条自检、表达顺序、改写增量规则、组织场景 |
-| `lenses/<scene>.md` | 请求落在已内置场景时加载：equity / career / application。只取参数，不取知识 |
+| `lenses/<scene>.md` | 请求落在已内置场景时加载：equity / application。只取参数，不取知识 |
 
 ---
 

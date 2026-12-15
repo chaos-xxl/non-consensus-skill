@@ -182,7 +182,7 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # fifteen types of fake non-consensus, eight sources of self-deception
 │       ├── grading.md             # six gates, weak-link scoring, four grades, upgrade path and stop conditions
 │       └── output-protocols.md    # output per mode, full checklist, rewrite-increment rule, organizational settings
-│   └── lenses/                    # scene lenses: equity / career / application — parameters only
+│   └── lenses/                    # scene lenses: equity / application — parameters only
 ├── skills/non-consensus-en/       # English translation, same eight references
 │   ├── SKILL.md
 │   └── references/

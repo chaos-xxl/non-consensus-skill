@@ -177,7 +177,7 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # 十五种伪非共识、八种自欺来源、社会激励
 │       ├── grading.md             # 六道硬门槛、七维弱链、四个等级、升级路径与停止条件
 │       └── output-protocols.md    # 各模式输出、完整十五条自检、改写增量规则、组织场景
-│   └── lenses/                    # 场景镜片：equity / career / application，只放参数
+│   └── lenses/                    # 场景镜片：equity / application，只放参数
 ├── skills/non-consensus-en/       # 英文版译本，八个 references 结构一一对应
 │   ├── SKILL.md
 │   └── references/
