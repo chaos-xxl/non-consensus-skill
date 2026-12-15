@@ -91,20 +91,20 @@ Limits are more useful than capabilities.
 ```bash
 git clone https://github.com/chaos-xxl/non-consensus-skill.git
 mkdir -p ~/.claude/skills
-cp -r non-consensus-skill/skills/non-consensus ~/.claude/skills/
+cp -r non-consensus-skill/skills/non-consensus-en ~/.claude/skills/
 ```
 
-For a single project, copy `skills/non-consensus` into that project's `.claude/skills/`.
+For a single project, copy `skills/non-consensus-en` into that project's `.claude/skills/`.
 
 **Kiro**
 
 ```bash
-cp -r non-consensus-skill/skills/non-consensus ~/.kiro/skills/
+cp -r non-consensus-skill/skills/non-consensus-en ~/.kiro/skills/
 ```
 
 If you prefer steering files, save `SKILL.md` as `~/.kiro/steering/non-consensus.md` and reference it with `#non-consensus`.
 
-> The skill's reference material is written in Chinese. It still replies in whatever language you write in; an English translation of the references is not included yet.
+> Working in Chinese? Install `skills/non-consensus` instead. Same methodology, and the Chinese version is the source of truth — the English one is a faithful translation of it.
 
 ## Usage
 
@@ -137,7 +137,7 @@ It routes to one of five modes on its own: discovery, audit, reframe, decision, 
 
 ```
 non-consensus-skill/
-├── skills/non-consensus/
+├── skills/non-consensus/          # Chinese, the source of truth
 │   ├── SKILL.md                   # entry: 11 hard rules, routing, triage, five modes, Lite/Deep output, grades, upgrade path
 │   └── references/
 │       ├── examples.md            # four canonical output shapes: reject, reframe, B-grade, zero result
@@ -148,6 +148,9 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # fifteen types of fake non-consensus, eight sources of self-deception
 │       ├── grading.md             # six gates, weak-link scoring, four grades, upgrade path and stop conditions
 │       └── output-protocols.md    # output per mode, full checklist, rewrite-increment rule, organizational settings
+├── skills/non-consensus-en/       # English translation, same eight references
+│   ├── SKILL.md
+│   └── references/
 └── evals/cases.md                 # nine regression cases, including two where the framework must not be used
 ```
 

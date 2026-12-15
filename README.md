@@ -92,6 +92,8 @@ cp -r non-consensus-skill/skills/non-consensus ~/.claude/skills/
 
 只给某个项目用：把 `skills/non-consensus` 复制到项目的 `.claude/skills/` 下。
 
+英文环境装 `skills/non-consensus-en`，方法与中文版一一对应；中文版是源，英文版是译本。
+
 **Kiro**
 
 ```bash
@@ -130,7 +132,7 @@ cp -r non-consensus-skill/skills/non-consensus ~/.kiro/skills/
 
 ```
 non-consensus-skill/
-├── skills/non-consensus/
+├── skills/non-consensus/          # 中文版，源
 │   ├── SKILL.md                   # 入口：十一条硬规则、深度路由、前置分流、五种模式、Lite/Deep 输出、等级与升级路径
 │   └── references/
 │       ├── examples.md            # 四段标准输出形状：驳回、重构、给 B 级、零结论
@@ -141,6 +143,9 @@ non-consensus-skill/
 │       ├── pseudo-consensus.md    # 十五种伪非共识、八种自欺来源、社会激励
 │       ├── grading.md             # 六道硬门槛、七维弱链、四个等级、升级路径与停止条件
 │       └── output-protocols.md    # 各模式输出、完整十五条自检、改写增量规则、组织场景
+├── skills/non-consensus-en/       # 英文版译本，八个 references 结构一一对应
+│   ├── SKILL.md
+│   └── references/
 └── evals/cases.md                 # 九个回归用例，含两个"不该用框架"的边界用例
 ```
 
