@@ -1,6 +1,6 @@
 {
   "name": "non-consensus",
-  "description": "Audit a judgment before you bet on it: decide whether a claim is really non-consensus, then turn it into something testable.",
+  "description": "一个让你赚取超额收益的 skill：判断一个观点是否真的是非共识，再决定押不押。",
   "version": "1.4.0",
   "author": {
     "name": "Chaos Xue",

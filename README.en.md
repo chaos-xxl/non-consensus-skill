@@ -11,9 +11,11 @@
 
 # Non-Consensus
 
-**Audit a judgment before you bet on it.**
+**A skill for earning excess returns.**
 
 It does not teach contrarianism. It puts a claim through a checkup: non-consensus relative to whom, as of when, under what conditions, backed by what evidence, changing what decision, and what fact would prove it wrong.
+
+Excess return only exists in the gap where most people don't believe it yet and you might be right. So establish that the gap exists before deciding to bet on it.
 
 ## 30 seconds
 

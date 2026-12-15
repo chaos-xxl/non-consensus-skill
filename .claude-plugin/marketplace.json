@@ -8,7 +8,7 @@
     {
       "name": "non-consensus",
       "source": "./",
-      "description": "Audit a judgment before you bet on it: decide whether a claim is really non-consensus, then turn it into something testable.",
+      "description": "A skill for earning excess returns: decide whether a claim is really non-consensus before you bet on it.",
       "version": "1.4.0"
     }
   ]
