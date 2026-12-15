@@ -66,7 +66,7 @@ Where it fits poorly:
 - **Distribution**: the target group mostly disbelieves the claim, or says otherwise while betting against it. Budgets, hiring, roadmaps and positions are more honest than statements.
 - **Truth**: the claim is closer to fact than the mainstream view. That requires first-hand evidence, a clear mechanism, and a falsifiable boundary.
 
-Cross the two and you get four states. Only "non-consensus and correct" is an edge; "non-consensus and wrong" is just wrong in public; "consensus and correct" has no information gap, so competition drops back to execution.
+Cross the two and you get four states: non-consensus and right earns excess return; non-consensus and wrong means you lose alone; consensus and right earns the average; consensus and wrong means everyone loses together.
 
 **Clearing both gates is still not enough.** A judgment can be non-consensus, correct, and worth nothing:
 
@@ -82,7 +82,7 @@ It's multiplicative, so the weakest factor dominates. "Few people believe it" ca
 
 ## Lifecycle
 
-<img src="assets/lifecycle.svg" alt="Six stages: invisible, fringe, controversy, inflection, consensus, priced in" width="100%">
+<img src="assets/lifecycle-en.svg" alt="Six stages: invisible, fringe, controversy, inflection, consensus, priced in" width="100%">
 
 Controversy is not the childhood of a non-consensus view; it's middle age. Public argument means the evidence is already strong enough to move some participants, and the window is already closing. Look for non-consensus in trending topics and launch events and you'll mostly find late consensus.
 
