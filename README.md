@@ -43,14 +43,14 @@ test ! -e .agents/skills/non-consensus && cp -R ../non-consensus-skill-2.0.0/ski
 
 ### Claude Code 插件
 
-在完整源码根目录打开 Claude Code。首次添加本地市场后，按需安装其中一项。
+在 Claude Code 中添加 GitHub 市场并安装中文版。
 
 ```text
-/plugin marketplace add ./
+/plugin marketplace add chaos-xxl/non-consensus-skill
 /plugin install non-consensus@chaos-skills
 ```
 
-英文版的安装命令是 `/plugin install non-consensus-en@chaos-skills`。若已有同名市场，先确认来源和待安装版本。远程市场发布这一版后，第一行可以换成 `/plugin marketplace add chaos-xxl/non-consensus-skill`。本地源码的版本不会自动出现在远端。
+英文版的安装命令是 `/plugin install non-consensus-en@chaos-skills`。若已有同名市场，先确认来源和版本。使用本地源码时，在仓库根目录打开 Claude Code，把第一行换成 `/plugin marketplace add ./`。
 
 安装后开新会话查看命令。不同客户端可能显示 `/non-consensus` 或 `/non-consensus:non-consensus`。市场按语言拆分。直接把仓库根目录作为插件加载时，宿主可能同时扫描两个语言目录。详见 [Claude Code 插件清单](https://code.claude.com/docs/en/plugins/manifest-reference)。
 

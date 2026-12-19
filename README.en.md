@@ -43,14 +43,14 @@ test ! -e .agents/skills/non-consensus-en && cp -R ../non-consensus-skill-2.0.0/
 
 ### Claude Code plugin
 
-Open Claude Code at the full source root. Add the local marketplace once, then install your preferred language.
+In Claude Code, add the GitHub marketplace and install the English edition.
 
 ```text
-/plugin marketplace add ./
+/plugin marketplace add chaos-xxl/non-consensus-skill
 /plugin install non-consensus-en@chaos-skills
 ```
 
-For Chinese, use `/plugin install non-consensus@chaos-skills`. If you already have a marketplace with this name, check the source and version first. Once this version is published remotely you can use `/plugin marketplace add chaos-xxl/non-consensus-skill` in place of the first line. A local candidate does not update GitHub.
+For Chinese, use `/plugin install non-consensus@chaos-skills`. If you already have a marketplace with this name, check its source and version first. For a local installation, open Claude Code at the repository root and replace the first line with `/plugin marketplace add ./`.
 
 Start a fresh session. Clients may display `/non-consensus-en` or `/non-consensus-en:non-consensus-en`. Marketplace entries are separate. Loading the full repository as a plugin directly may expose both languages through the default directory scan. See the [Claude Code manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference).
 
