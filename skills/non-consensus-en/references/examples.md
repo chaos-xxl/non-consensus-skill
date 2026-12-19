@@ -14,7 +14,7 @@ For the same rain event, check each station's hourly starting inventory, loans, 
 
 ## Confirmation · Give credit when warranted
 
-> Verified exercise. Of 20 dispatchers, 16 doubted a different loading sequence could move the final departure up by 15 minutes. Four believed it could. Two teams independently randomized the sequence with load, staffing and safety constraints fixed. Departures averaged 19 and 18 minutes earlier. Both intervals have lower bounds above 15. Did the claim hold?
+> Verified exercise. Of 20 dispatchers, 16 predicted that a new loading sequence would bring the last departure forward by less than 15 minutes on average. Four predicted at least 15 minutes. Two teams independently randomized the sequence with load, staffing and safety constraints fixed. Departures averaged 19 and 18 minutes earlier. Both intervals have lower bounds above 15. Did the claim hold?
 
 **Yes. The minority was right on this route under the tested conditions.** Before the trials, 16 of 20 expected the change to fall short. Both trials cleared the threshold, which supports grade A for that effect. This answers the original question. Other routes and the dispatchers' current views need their own evidence.
 
@@ -22,7 +22,7 @@ For the same rain event, check each station's hourly starting inventory, loans, 
 
 > Our checked lease permits morning sublets. Maximum total revenue for the remaining mornings is 8,000. The only legal option requires a 10,000 fit-out with no residual value or other benefit. Should we keep interviewing potential tenants?
 
-**Pass on this lease.** Even full occupancy leaves a 2,000 shortfall. More interviews cannot change that ceiling. Reopen if the equipment can be reused, cost falls or the lease is extended. The right to sublet still stands.
+**Pass on subletting.** Even full occupancy leaves a 2,000 shortfall. More interviews cannot change that ceiling. Reopen if the equipment can be reused, cost falls or the lease is extended. The right to sublet still stands.
 
 ## Reframing · Two valid concerns
 

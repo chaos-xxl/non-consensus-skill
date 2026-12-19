@@ -4,7 +4,7 @@
 
 Answer the actual question first. Place the grounds and consequences close to the conclusion. Choose a useful shape below. A short paragraph often suffices. Fit essential limits inside the requested length or sentence count.
 
-- **Discovery.** Lead with the best lead, the anomaly behind it and a record that distinguishes two explanations. Rank multiple candidates by the value of checking them. Separate supported findings from leads.
+- **Discovery.** Start with the most promising finding, the anomaly behind it and a record that distinguishes two explanations. Rank multiple candidates by the value of checking them. Separate supported findings from leads.
 - **Audit.** Say what holds and which part lacks distribution or evidence. Give the strongest alternative and the observation that would change the answer. Confirm an original claim that passes.
 - **Reframe.** Explain which question each side answered and find a common measure. Identify a shared premise only when warranted. Say which observation or choice the new framing changes.
 - **Decision.** Name the preferred option, binding constraint and switch condition. If a test is worthwhile, include the smallest intervention, comparison, measure, cap, stop and review point. Preserve valid findings when action is infeasible.

@@ -40,6 +40,6 @@ For the unfinished work, collect queue entry, first handling, approval and compl
 
 ## 4　Give the smallest useful result
 
-Lead with the strongest or most consequential finding. Rank candidates by what the next observation would change. Combine variants that depend on the same distinguishing test. With no credible claim, say so and offer a lead, counterexample, boundary or conditional result. Avoid promises of originality without evidence.
+Lead with the strongest or most consequential finding. Rank candidates by what the next observation would change. Combine variants that depend on the same distinguishing test. With no credible claim, say so and offer a lead, counterexample, boundary or conditional result. Where useful, turn the lead into a question someone can take to an interview, meeting or review. Name a concrete object and a record to inspect. Avoid promises of originality without evidence.
 
 For a bare topic, define a feasible sample and seek original and competing evidence if research is available and permitted. Otherwise give one record worth finding with two possible readings, or ask the single question that determines scope. Stop at the evidence boundary.

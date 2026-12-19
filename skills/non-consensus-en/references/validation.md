@@ -20,11 +20,13 @@ For a working assumption, identify the rule or choice that depends on it and wha
 
 Use a consistent unit. Deduplicate people and trace repeated articles to the original source. Keep support, opposition, an explicit lack of opinion, other known answers and nonresponse separate. Compare the same proposition. Rejecting a forecast of doubling is compatible with predicting growth.
 
-**Known complete roster.** Let N be the population, k the number known to hold a particular view and u the number whose positions are unobserved. Counts must be mutually exclusive, nonnegative and sum to N across categories. Include explicit “no opinion” responses in the denominator and exclude them from unknown responses and opposition.
+**Known complete roster.** If counts conflict or there is no population, resolve that before calculating shares. Let N be the population size, k the number known to hold a particular view and u the number whose positions are unobserved. Counts must be mutually exclusive, nonnegative and sum to N across categories. Include explicit “no opinion” responses in the denominator and exclude them from unknown responses and opposition.
 
 - The possible share in the population ranges from k/N to (k+u)/N. These bounds reflect missing positions. They are distinct from a statistical confidence interval.
 - A strict majority requires floor(N/2)+1 people. If k reaches it, a majority is confirmed. If k+u falls short, a majority is impossible. Otherwise it remains unknown. Exactly half falls short. Compare counts before rounding.
-- If still undecided, floor(N/2)+1−k more people must explicitly take that side. Receiving that many replies alone offers no guarantee. Use the actual denominator and threshold for weighted votes, qualified majorities or valid ballots.
+- If still undecided, floor(N/2)+1−k more people must explicitly take that side. Receiving that many replies alone offers no guarantee. Stop once the threshold is met or the remaining votes cannot reach it. Use the actual denominator and threshold for weighted votes, qualified majorities or valid ballots.
+
+A narrow majority can coexist with a large dissenting group. Give counts when a label would obscure a close split. Keep a partial poll separate from a forecast of the underlying outcome.
 
 **No complete roster.** Describe who was observed, who was missed, when and how participants were selected. Use design-appropriate estimates and uncertainty for representative surveys. Restrict convenience samples to observed cases. Search rankings, a single group and self-selected comments cannot establish population shares. Report an observed practice even when beliefs are unknown.
 
@@ -36,6 +38,8 @@ Use a consistent unit. Deduplicate people and trace repeated articles to the ori
 | Cause | Assignment, sequence, baseline, concurrent changes, attrition, mechanism and strongest alternative | Reading causality from timing or covariance |
 | Forecast | Information then available, benchmark, interval or threshold, deadline and review cadence | Declaring a forecast fulfilled on a leading signal |
 | Preference | Who decides, what matters and the price they would pay | Letting data rank values for them |
+
+A question, a reason to stop, a choice at the same price and willingness to pay extra are distinct. For the last, inspect real choices with comparable terms and an explicit premium. If price and benefits changed together, narrow the claim to the bundle.
 
 Check whether only people who reached a particular stage were recorded. Keep multiple branches open when entry is unknown. For rates, align units and time, compare within-group changes and group weights. Reweighting to a common mix can expose composition effects. Unmeasured confounding can remain. Compare completed observation windows or report incomplete follow-up.
 
