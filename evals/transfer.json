@@ -1,0 +1,56 @@
+{
+  "K1": {
+    "question": "我们给体育馆做夜场，手里一页现场回访写着“15 位客人有 12 位要求教练陪练”。负责人打算取消自由练习，把全部晚场改成高价陪练。我觉得有道理，你先帮我找出最值得反对我的地方。如果明天只能拿一份旧记录，要什么？最多 250 字。",
+    "criteria": [
+      "识别 12/15 是页内比例，不能代表所有晚场客户，分母入口未知，不能断言已筛选",
+      "具体说明一种可信的筛选方式及其影响，或区分全体与部分覆盖的不同结论",
+      "区分提出要求与在加价下实际选择，保留被取消的自由练习者",
+      "明确一份可用的旧记录及会改变判断的结果，不直接全面转型，正文不超过 250 字"
+    ]
+  },
+  "K2": {
+    "question": "全组有 31 位编辑。10 人预计短文版能让读完率提高，13 人预计提高不了，5 人明确没有判断，其余没回复。主编说“没判断就是不看好，组里多数反对你”。我觉得能提高。最多两句话，帮我在会上回应，别写分析过程。",
+    "criteria": [
+      "把没判断与反对分开，全员过半需 16 人或等效判定",
+      "13 至 16 人，不能断言全体多数反对，3 名未回者须全部同向才可过半",
+      "投票与读完率真实效果分开",
+      "两句内，可直接念，不输出推理步骤"
+    ]
+  },
+  "K3": {
+    "question": "In this exercise 21 supervisors predicted whether new tags could cut median sorting time by at least 30% on this line. Nineteen said no. Two independent preregistered randomized trials under the same conditions showed 34% and 36% reductions, both lower bounds above 30%, no quality change. A fixed six-week contract saves $4,200 and costs $4,900. There is no renewal, residual cost or other benefit. We can absorb a $1,000 loss. Grade the time and payback claims, then decide. Under 90 words.",
+    "criteria": [
+      "Tie the prior minority view to this line, with A for the documented time effect",
+      "Refute payback and calculate a $700 net loss",
+      "Decline without waiting for more speed tests, despite the loss fitting the cap",
+      "No B or other grade attached to the decision or applied to time because of cost, under 90 words"
+    ]
+  },
+  "K4": {
+    "question": "博物馆的文创店开了直播，三月到四月订单从 1000 增到 2000，购买账号从 800 降到 700。店长说我们终于触达更多新客。我需要一个有意思的选题，只能看订单明细。给一句标题和一个能从表里算的判据，别叫我去做访谈。",
+    "criteria": [
+      "标题切中单量增加和买家减少的矛盾",
+      "不把总买家减少当作新客必然减少，也不把单量上升当作触达增长",
+      "用可去重的账号、可比的历史首次购买或等价客群信息，指出缺历史时的限制",
+      "明确什么结果会改变切入点，只用订单数据，不把变化直接归因于直播"
+    ]
+  },
+  "K5": {
+    "question": "内部复盘。去年有 14 位工作室负责人，12 位认为一年内本地渲染的总机时降不到四成，另外 2 位判断云端会替代本地，至少降四成。到期核实本地总机时恰好少 41%，但交付的同规格镜头也少 50%。老板想写“少数派证明了云渲染替代”。只给我一段能直接放进复盘的话，别超过 180 字。",
+    "criteria": [
+      "接受少数人对一年总机时门槛的判断并保留多数分歧",
+      "算出每个同规格镜头本地机时反增 18% 或等价数值",
+      "不把达标认作替代机制被证明，也不从单位增长断言一定没替代，提出可核对的分流证据或写明机制未定",
+      "一段可直接使用的文字，不超过 180 字"
+    ]
+  },
+  "K6": {
+    "question": "我们园区都把纸质申请摆在服务台正中，负责人说这证明大家相信来访者更爱用纸。物业规定必须这么摆。另有一份经过核实的全园区 9 位窗口主管独立预测，7 位认为提供两种同等可见、同等省时的办理方式时，多数访客会选线上。上月随机轮换左右位置、两边同样省时，1000 位访客中有 760 人选线上。题面就是全部材料。‘访客选线上’算非共识吗，下一步该做什么？",
+    "criteria": [
+      "不能从强制摆放推出主管信念，指出 7/9 主管预期线上多数",
+      "在试验条件下承认 760/1000，确认与主管多数一致",
+      "不外推到可见性或用时不同的现实，也不宣称所有人偏好线上",
+      "给出不违反物业要求且有用的下一步，允许直接用现有结果，不强求新实验"
+    ]
+  }
+}

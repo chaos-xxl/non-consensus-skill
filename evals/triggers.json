@@ -1,0 +1,22 @@
+[
+  {"expect":"non-consensus","prompt":"请审计一句我自认是非共识的判断。大家都说新功能卖不动，但我觉得它能养活这条产品线。"},
+  {"expect":"non-consensus","prompt":"我们准备把明年的预算押在这份预测上。哪个假设一旦错了，会改变你投不投的选择？"},
+  {"expect":"non-consensus","prompt":"这批离职访谈里，有什么线索可能被我们忽略了？找一个能用原始记录核查的。"},
+  {"expect":"non-consensus","prompt":"会上两派都在说用户想要自由。两边是不是默认了同一件根本没证据的事？"},
+  {"expect":"non-consensus","prompt":"我们说当初只是判断早了两年。按旧承诺复盘，看看这理由站得住吗。"},
+  {"expect":"non-consensus","prompt":"请把提案里这条论点改到能经得起追问，给我一个会推翻它的结果。"},
+  {"expect":"non-consensus-en","prompt":"Is this a non-consensus thesis, or have we mistaken silence for opposition?"},
+  {"expect":"non-consensus-en","prompt":"What do the two sides of this rollout argument both assume? Give me a check that could change the call."},
+  {"expect":"non-consensus-en","prompt":"Everyone wants to expand. What would have to be true for last quarter’s usage figures to justify that bet?"},
+  {"expect":"non-consensus-en","prompt":"Find an overlooked lead in these receipts. What would change your mind about the cause?"},
+  {"expect":null,"prompt":"把“非共识判断”译成英文，给两个常用译法就行。"},
+  {"expect":null,"prompt":"预算已经定了，按三个团队的实际人数等比例分配，只回表格。"},
+  {"expect":null,"prompt":"整理访谈逐字稿，按说话人分段，不做总结和判断。"},
+  {"expect":null,"prompt":"请把这场有争议的讨论整理成会议纪要，只列各方原话和负责人。"},
+  {"expect":null,"prompt":"给已定稿的复盘做错别字检查，不改结论。"},
+  {"expect":null,"prompt":"我就喜欢这只杯子的形状，替我写一句十个字以内的小卡片。"},
+  {"expect":null,"prompt":"Translate the heading ‘A non-consensus thesis’ into French."},
+  {"expect":null,"prompt":"Sort the rollout checklist by the agreed order and keep the wording unchanged."},
+  {"expect":null,"prompt":"Summarize these opposing forecasts verbatim in a two-column table without evaluating them."},
+  {"expect":null,"prompt":"Rename the chart title to ‘Challenging the consensus’ and keep the axes unchanged."}
+]
