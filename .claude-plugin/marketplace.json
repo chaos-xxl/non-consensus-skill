@@ -7,12 +7,33 @@
   "plugins": [
     {
       "name": "non-consensus",
-      "source": "./",
-      "description": "Examine a contested claim, find evidence that would change the decision and weigh the cost. Chinese edition.",
+      "source": "./skills/non-consensus",
+      "description": "中文版。检验一条判断与谁有分歧、证据够不够，以及今天值不值得行动。",
       "version": "2.0.0",
       "skills": [
-        "./skills/non-consensus"
-      ]
+        "./"
+      ],
+      "strict": false,
+      "author": {
+        "name": "Chaos Xue",
+        "url": "https://github.com/chaos-xxl"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "non-consensus-en",
+      "source": "./skills/non-consensus-en",
+      "description": "English edition. Test a claim against the group’s expectations, weigh the evidence and decide what to do.",
+      "version": "2.0.0",
+      "skills": [
+        "./"
+      ],
+      "strict": false,
+      "author": {
+        "name": "Chaos Xue",
+        "url": "https://github.com/chaos-xxl"
+      },
+      "license": "MIT"
     }
   ],
   "metadata": {
