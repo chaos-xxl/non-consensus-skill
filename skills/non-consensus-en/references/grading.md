@@ -1,145 +1,49 @@
-# Grading and Screening
+# Evidence, action and review
 
-## 1. Six hard gates
+Name the proposition before assigning a letter. Separate distinct propositions. Plain words often suffice.
 
-If any one fails, the claim can at most be labelled "hypothesis pending verification" and cannot serve as the main non-consensus conclusion:
+## Grade the evidence for one proposition
 
-1. The reference group, time and scope are explicit;
-2. You can steelman the majority;
-3. The proposition is falsifiable;
-4. There is real evidence, not merely reversal rhetoric;
-5. There is a mechanism, and also the strongest alternative explanation;
-6. If it holds, it would change a specific judgment or action.
+| Result | Criterion | Include |
+|---|---|---|
+| **A · well supported** | The claim passes the checks relevant to its type and scope. Remaining uncertainty would not change the stated conclusion | Evidence, boundary and a reason to revisit it |
+| **B · supported, still open** | A real signal exists, but a measurement, alternative explanation or extrapolation could change the answer | The most useful missing record, how to check it and what moves confidence either way |
+| **C · exploratory** | A plausible lead or mechanism lacks independent testing | The speculative part and first check |
+| **Refuted** | Reliable evidence directly contradicts the original claim on its own terms | Which part failed and which narrower result survives |
+| **Unknown or untestable** | A decisive record is missing, or every outcome counts as a success | The gap or a testable replacement question |
 
-## 2. Seven-dimension weak-link scoring
+Weak contrary signals reduce confidence without necessarily refuting a claim. An interval straddling a threshold establishes neither passage nor zero effect. The fact, its cause and transfer to another setting may have different status.
 
-Score each dimension 0–5; for heuristic use only.
+### What counts as sufficient
 
-| Dimension | Core question |
-|---|---|
-| **Distribution gap C** | Is it really not yet widely accepted relative to the target group? |
-| **Truth support T** | How strong are the primary evidence, the cross-evidence and the base rates? |
-| **Mechanism clarity M** | Why does it hold, and is the causal chain testable? |
-| **Falsifiability F** | What would make it fail, and are the boundaries clear? |
-| **Consequence strength I** | If it is right, which conclusions must be recomputed? |
-| **Actionability A** | Can it be turned into an experiment, a decision or an early position? |
-| **Window W** | Is it still not consensus, and not yet fully priced in? |
+- **Historical fact.** Inspect source records and coverage. A complete account can establish a past transaction without waiting for a future signal.
+- **Cause.** Check whether the design distinguishes the strongest alternative. Look for allocation, co-interventions, attrition, compliance and uncertainty. Randomization directly identifies the effect of the assigned contrast only. Independent checks should target the actual weakness.
+- **Forecast.** Evaluate support using information available at the time. Specify the population, benchmark, deadline, metric, checkpoints and revision conditions. Even a well-supported forecast has yet to resolve. Evaluate delivery against its original terms. A single outcome may settle a deterministic promise. Probability calibration takes a series of comparable predictions.
+- **Distribution.** Report separately using the [distribution check](validation.md). Reserve “credible non-consensus” for a demonstrated opposing majority or operative default plus A-level support for the competing claim. Confirm a sound consensus. Keep supported facts when prevalence is unknown.
 
-Do not simply average them. Core quality is set by the weakest link:
+Older grades combined evidence with action. Preserve the original label and date, then reassess from the original record. If that record is missing, say “legacy grade, components unknown.” Avoid automatic conversion.
 
-> **Core credibility ≈ min(C, T, M, F)**
+## Decide what it is worth
 
-Consequence, actionability and window determine whether it is worth committing to.
+Establish the baseline action without the new insight. If unclear, mark the proposed comparison as provisional. Use the same horizon to compare incremental benefits, who gets them, costs, exit, worst loss, resource use and the next best alternative. Separate upfront expense, recurring net benefit and recoverable amounts. Count each cost once.
 
-**Do not output a composite score.** Report four statuses separately: distribution status, epistemic strength, decision value, window status. Unknowns stay unknown; do not convert them into a number.
+1. **Eliminate unaffordable choices.** Reject or redesign plans beyond the loss cap. Where the stakes are high and the cap is missing, provide conditions without inventing a cap.
+2. **Check net value.** Price, benefit capture, opportunity cost and timing affect action. They affect an evidence grade only if they enter that proposition. Strong effects can still leave a bad deal.
+3. **Ask if learning is worth the cost.** State what you would do under each likely result. Skip further testing for this decision if both lead to the same action, evidence would arrive too late or checking costs more than the loss it could avert.
+4. **Use the smallest useful check.** Start with existing records. Define a comparison, metric, safeguards, timing, maximum cost and what moves the decision either way. Derive thresholds from actual constraints. Explain assumptions behind proposed thresholds. Avoid fixed sample promises without a baseline, minimum meaningful effect and variability.
 
-## 3. Four output grades
+Illustration. Verified electricity savings over a lease are 4,000. Installation is 5,500 with no residual value. If there are no other benefits, the saving holds, payback within the lease is refuted and the net loss is 1,500. No more meter readings are needed unless the quote or horizon changes.
 
-| Grade | Name | Conditions | Use |
-|---|---|---|---|
-| A | **Credible non-consensus** | Distribution evidence sufficient, mechanism and facts support each other, disconfirming conditions explicit, can guide action | Can serve as the main conclusion |
-| B | **High-value candidate** | Mechanism relatively strong but key evidence still missing | Suitable for a low-cost experiment |
-| C | **Speculative** | Has reframing value, but cannot yet carry a decision | Used to open up thinking |
-| Rejected | **Pseudo-consensus** | Nothing left but posture, novelty or semantic reversal | Does not enter decisions |
+## Keep a reviewable record
 
-B is not a failure. The conditions for moving up to A, and the situations in which you must stay at B, are in Section 7.
+Offer a log when tracking would help. This is a template, with no automatic file writes, reminders or actions.
 
-## 4. Five ways to be right and lose
+> **Baseline** · Date, information then available, group, original wording and intended action.
+>
+> **Change** · Which evidence changed the choice, scale, sequence or scope? If unchanged, why?
+>
+> **Predictions** · How would the explanations differ on one record? Set a checkpoint, deadline and stopping rule.
+>
+> **Review** · Outcome by deadline, actual action and net cost. Keep unobserved alternatives unknown without a comparison.
 
-Between a correct judgment and a realized result there are several failure paths. A review must distinguish:
-
-1. **Right direction, wrong time**: the judgment eventually holds, but after resources run out or the window closes;
-2. **Right fact, wrong consequence**: the fact holds, but the strength, scope or transmission path of the consequence is judged wrong;
-3. **Right, but already priced in**: the view is not yet universally shared, but the market and resource allocation already reflect it;
-4. **Right, but no executable path**: it cannot be verified, positioned or exited;
-5. **Right, but sized wrong**: position size, leverage or staying power does not match the timescale of the judgment.
-
-The first review question is not "was the conclusion right", but "was the insight converted into a result, at the right time and in the right way".
-
-## 5. Betting discipline
-
-Bet size should match evidence strength, reversibility and loss cap.
-
-- A-grade evidence, reversible, controlled loss → can be fast, can be tried;
-- B-grade evidence, partly reversible → small-scale experiment, with a stop condition;
-- C-grade or below → write it down only, do not bet.
-
-Non-consensus is a cognitive edge, not a reason to go all in. Betting everything the moment you see the direction is not foresight; it is turning a judgment into a gamble.
-
-## 6. Judgment log
-
-For judgments that need long-term verification, record:
-
-```text
-Date proposed:
-Version:
-Proposition:
-Reference group:
-Consensus at the time:
-Evidence and sources:
-Core mechanism:
-Current confidence:
-Leading indicators:
-Failure conditions:
-Expected verification date:
-Actions taken:
-Subsequent updates:
-Final outcome: correct / partly correct / wrong / undeterminable
-Type of error: factual / mechanistic / timing / boundary / action
-```
-
-### Ongoing updates
-
-- Update confidence when new evidence arrives; do not defend your ego;
-- Record what you once believed, to prevent retroactively rewriting memory;
-- Reassess the window once the judgment enters the contested or consensus stage;
-- When falsified, state whether the error was in fact, mechanism, timing or boundary;
-- Periodically clear out old judgments that have become consensus.
-
-## 7. Upgrade path and stop conditions
-
-A grade is not a verdict; it is a set of instructions for the next action. When giving a B, you must give the upgrade path as well, otherwise the user only feels "rejected" rather than "knowing what to do".
-
-### 7.1 Conditions for moving from B to A
-
-All five must hold at once; missing one still leaves it at B.
-
-1. **Reproducible distribution**: there is a clear sampling frame (population, time window, sources) and it can be observed repeatedly, rather than being an accumulation of individual cases and impressions.
-2. **Discriminating evidence appears**: at least one piece of evidence that "is more likely to appear under your explanation and less likely under the strongest opposing explanation" has actually been observed.
-3. **The mechanism survives alternative explanations**: the causal chain is testable, and the strongest alternative explanation has been ruled out rather than ignored.
-4. **The falsification condition has been through one round**: the failure condition written down in advance has passed one checkpoint and was not triggered.
-5. **The window has delivered once**: a leading indicator has moved in the expected direction once within the preset time window.
-
-### 7.2 Upgrade signals
-
-- the sample moves from individual cases to a reproducible distribution;
-- evidence appears that would exist only under your explanation;
-- the strongest version of the opposing case is absorbed by your mechanism, rather than beaten back by your rebuttal;
-- behavioral evidence (money, people, roadmap, price) begins to move in the same direction as the narrative.
-
-### 7.3 Downgrade signals
-
-- the key fact, once verified, turns out to be the opposite;
-- an equally simple or simpler alternative explanation appears;
-- the checkpoint comes due and the leading indicator has not delivered;
-- the judgment has been priced in or institutionalized, and the window has closed.
-
-### 7.4 Cases that must stay at B and may not be upgraded
-
-Even if the evidence looks sufficient, the following four are not upgraded:
-
-1. **The commitment is irreversible and exceeds the loss cap**: when the amount, timing or consequences cannot be withdrawn, the standard cannot be lowered on the grounds that "the evidence is roughly good enough".
-2. **The sample cannot be expanded**: one-off events and unique decisions have no distribution to speak of, and can only be handled as scenario analysis.
-3. **The window is shorter than the verification cycle**: by the time verification is done, the opportunity is gone. In that case, either take a small B-grade position or give it up.
-4. **The judgment depends on information that cannot be checked**: inside information and non-public data can only be a lead, never a pillar of the conclusion.
-
-### 7.5 How to phrase the output
-
-When giving a B, state three things at the same time:
-
-- which item is still missing (referring to the numbering in 7.1);
-- what the lowest-cost action is that could fill it;
-- roughly what grade it could reach once filled.
-
-Example phrasing: "This is B for now, and what it's missing is item 1: your eight customers have already passed technical evaluation, so what you have is a subset, not the population. Add a forward-looking record that also covers the part that was screened out—two weeks should do it—and if it holds you can upgrade to A or be refuted outright."
-
+Preserve old forecasts and append dated updates. Assess judgment quality using information available then, and delivery from the eventual record. Separate factual, causal, timing, scope and execution errors. If right but unrewarded, check timing, capture by others, pricing, feasibility and excessive exposure. A lucky result cannot validate a method either.

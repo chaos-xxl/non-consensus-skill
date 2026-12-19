@@ -8,8 +8,14 @@
     {
       "name": "non-consensus",
       "source": "./",
-      "description": "A skill for earning excess returns: decide whether a claim is really non-consensus before you bet on it.",
-      "version": "1.4.0"
+      "description": "Examine a contested claim, find evidence that would change the decision and weigh the cost. Chinese edition.",
+      "version": "2.0.0",
+      "skills": [
+        "./skills/non-consensus"
+      ]
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Judgment and decision-making skills by Chaos Xue."
+  }
 }

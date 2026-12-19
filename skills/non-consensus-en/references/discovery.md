@@ -1,111 +1,45 @@
-# Discovery Process
+# Finding a claim worth investigating
 
-## Step 0: First establish what it is meant to change
+First identify what the answer should change. A new boundary can advance understanding. A resource decision needs a condition that changes the ranking of options. An article needs a lead the reader could check. Zero credible findings still leaves room for a useful question.
 
-Before looking for a view, answer:
+## 1　Build a strong ordinary explanation
 
-- Is this for understanding, a decision, an investment, a product, research, or expression?
-- If the judgment holds, which decision changes?
-- Who bears the cost of being wrong?
-- Which time scale is the meaningful one?
+Extract the pivotal observation with its unit, date and origin. Separate observations, mechanisms, forecasts and preferences. Start with an explanation that accounts for much of the evidence with few assumptions. When a majority is documented, explain its strongest grounds and where they held. Otherwise, call this a comparison hypothesis.
 
-When there is no decision consequence, output an "interesting explanation" instead of forcing the material up into a non-consensus asset.
+**Follow the observation that even a reasonable account struggles to explain.** After a process change, the queue is shorter, yet just as much work remains unfinished at closing. Both observations could be true. Where does work wait now?
 
-## Step 1: Draw the consensus map
+## 2　Turn an anomaly into a testable question
 
-List at least:
+Start with the rows the material warrants. Scan all for an exhaustive request. Leave the list of operations out of the answer.
 
-| Item | Content |
-|---|---|
-| Reference group | Who counts as "most people" |
-| Time point | How long this judgment stays valid |
-| Explicit claim | What they say in public |
-| Implicit action | What budgets, products, and behavior are actually betting on |
-| Supporting evidence | Why this consensus is reasonable |
-| Historical conditions | Why it held in the past |
-| Latent weakness | Which premise is most likely to change |
-
-If you cannot find real evidence of a consensus, stop using the label "non-consensus."
-
-## Step 2: Split the material into four layers
-
-| Layer | Definition | Sample phrasing |
+| Signal | Change the question | Inspect |
 |---|---|---|
-| **Observed fact** | Phenomena and data others can re-check | "The logs show…" |
-| **Interpretive judgment** | Understanding of the mechanism behind the facts | "This more likely means…" |
-| **Prediction** | A judgment about an outcome that has not happened yet | "If the mechanism holds, expect…" |
-| **Value preference** | A choice about good and bad, what ought to be, and goals | "We place more weight on…" |
+| Missing evidence | Check absence | Whether a normally recorded outcome was measured before treating its absence as meaningful |
+| Words diverge from choices | Change behavioral evidence | Reuse, renewals, purchases and foregone alternatives under different constraints |
+| Denominator mismatch | Change the denominator | All eligible cases and who disappears at each stage |
+| An average hides variation | Change the unit | Within-person, cohort or task changes, then composition |
+| Timing mismatch | Change the horizon | When people who agree on direction expect to cross a business threshold |
+| Possible reverse causation | Reverse the arrow | Patterns before treatment and who enters treatment |
+| Proxy metric | Change the objective | End-to-end completion, net benefit or trust alongside the proxy |
+| Boundary failure | Expand the object | Collaboration, delivery and rework across the entire process |
+| Moving bottleneck | Find the next constraint | Backlog or idle capacity after one step gets faster |
+| Second-order response | Follow one more step | How participants adapt, amplify, cancel or reverse the effect |
+| Ignored constraint | Break a false choice | Which resource both sides assume fixed and whether the dispute survives relaxing it |
+| Unexpected winner | Track value capture | Who benefits, who pays and who controls the scarce complement |
 
-Only the first three have testable truth conditions; a value preference requires a stated goal and cannot be disguised as "the correct answer."
+With agreement on direction, check **magnitude, timing, scope and who benefits**. Solve backwards from the decision threshold. If two segment effects transfer under a stable mix assumption, find the mix where the aggregate reaches the threshold. Check feasibility, comparable denominators and who actually predicted the segment difference in advance.
 
-## Step 3: Look for anomalies, not for a quick reversal
+## 3　Put competing explanations against the same record
 
-Scan these twelve positions first:
+1. **Write both predictions.** What outcome follows naturally from the ordinary explanation? How would the alternative differ on the same metric over the same period? Both mechanisms may operate.
+2. **Look for the observation most likely to overturn your account.** Favor existing records. Discard observations that fit both equally well. Change one factor at a time or cross factors so their effects can be separated.
+3. **State the consequences.** Which result favors each explanation? What would leave the matter open? Prefer accessible evidence where the predictions diverge and the decision changes.
+4. **Test the lead.** A pattern found by slicing existing material is a candidate. Check independent records, another complete period or a prespecified contrast. Apply [distribution and evidence checks](validation.md) and [grading](grading.md) before giving it a stronger label.
 
-1. **Negative space**: In the material everyone presents, which key data is consistently absent?
-2. **Saying-doing gap**: Do the spoken narrative and the budget, hiring, or product roadmap point in opposite directions?
-3. **Denominator mismatch**: Has the denominator behind growth, success rate, or penetration rate been swapped?
-4. **Average trap**: Is overall health masking deterioration in the core group?
-5. **Time mismatch**: Is short-term improvement paid for with long-term cost, or is the long-term direction hidden by short-term noise?
-6. **Causal inversion**: Is the thing treated as the cause actually the result?
-7. **Metric substitution**: Is the team optimizing a visible metric rather than the final goal?
-8. **Boundary failure**: Have the historical conditions that supported the consensus changed?
-9. **Bottleneck migration**: As capability grew, has the step that limits the outcome changed?
-10. **Second-order reaction**: Once everyone acts on the consensus, does the consensus itself stop holding?
-11. **Ignored constraint**: Do what users "want" and what they can actually bear contradict each other?
-12. **Anomalous sample**: Is the counterexample just noise, or does it expose a boundary of the mechanism?
+For the unfinished work, collect queue entry, first handling, approval and completion times for the same tasks. A shift to approval delays predicts shorter initial waits and longer later waits. If throughput improves but additional jobs arrive, end-to-end time may fall while arrivals increase. Align job complexity and staffing before changing approvals or capacity. If both mechanisms operate, estimate each contribution.
 
-An anomaly is a candidate entry point, not a conclusion. The next step must be to find the mechanism.
+## 4　Give the smallest useful result
 
-## Step 4: Generate candidates with the reframing operators
+Lead with the strongest or most consequential finding. Rank candidates by what the next observation would change. Combine variants that depend on the same distinguishing test. With no credible claim, say so and offer a lead, counterexample, boundary or conditional result. Avoid promises of originality without evidence.
 
-Run each of these against the original question:
-
-- **Change the object**: from a single product to the whole system, from the model to the workflow, from the tool to the task;
-- **Change the unit**: from the average user to the key segment, from the individual to the network, from the company to the ecosystem;
-- **Change the denominator**: beyond the number of successes, examine all attempts, exposed users, or long-term retention;
-- **Change the time**: separate short term from long term, leading indicator from lagging outcome, direction from speed;
-- **Change the bottleneck**: when capability is no longer scarce, look for the new constraint;
-- **Reverse the causal direction**: does A cause B, or did B select A;
-- **Change the behavioral evidence**: from "what users say they want" to "what users actually use, repeatedly";
-- **Change the objective function**: are growth, profit, experience, and trust being treated as one thing?
-- **Change the order**: from direct effects, carry the reasoning forward into how participants react and how the system feeds back;
-- **Break the false dichotomy**: is the answer neither A nor B, but a question that needs a third dimension?
-- **Check the absence**: why has a piece of evidence, a product move, or a metric that should have appeared failed to appear?
-- **Check value migration**: once supply becomes abundant, where does scarcity move—to which complementary asset?
-
-These operators only generate hypotheses; they do not prove them.
-
-## Step 5: Write an auditable non-consensus card
-
-```text
-Candidate proposition:
-Reference group and time point:
-Majority judgment:
-Why the majority is reasonable:
-My different judgment:
-Scope and horizon:
-Core mechanism:
-Direct evidence:
-Inferred evidence:
-Strongest opposing explanation:
-If I am right, what else should be observed:
-What fact would prove me wrong:
-Latest verification date:
-Which decisions must be recomputed if it holds:
-Smallest action available:
-Current confidence: low / medium / high
-Lifecycle: invisible / marginal / contested / turning point / consensus
-```
-
-One-sentence template:
-
-> As of T, most of group G believe X, mainly because of A; but under conditions C, I judge Y to be more likely, because of mechanism M, supported by evidence E. If Y holds, the existing conclusion D must be recomputed; if F appears, the judgment fails.
-
-## Three common process errors
-
-**Working backward from the conclusion.** First comes "I always felt X was a bubble," then the search for examples that support it. The tell: the consensus map has one line, the candidate card has five.
-
-**Treating an anomaly as the conclusion.** One counterexample appears and the rule is declared void. A single counterexample can only refute an absolute proposition; it cannot establish an opposite rule on its own.
-
-**Skipping Step 0.** A judgment with no decision consequence gets packaged as a non-consensus asset; it reads beautifully, and no one acts differently because of it.
+For a bare topic, define a feasible sample and seek original and competing evidence if research is available and permitted. Otherwise give one record worth finding with two possible readings, or ask the single question that determines scope. Stop at the evidence boundary.

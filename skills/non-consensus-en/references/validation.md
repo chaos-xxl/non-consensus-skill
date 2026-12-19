@@ -1,144 +1,59 @@
-# Validation and Distribution Audit
+# Checking distribution and evidence
 
-## 1. Evidence levels
+Begin with the weakest premise likely to change the answer. Ask which exact sentence a number can support.
 
-| Level | Evidence | Use |
+## Define the comparison
+
+Before inspecting outcomes, preserve the original wording, unit, date, scope and threshold. Choose the group relevant to the question before looking at who disagrees. Studying customers, winning a budget and estimating what a price implies may require three different records.
+
+| Question | First record to check | Limit |
 |---|---|---|
-| **A: first-hand direct evidence** | Raw data, logs, source code, experiments, contracts, financial statements, physical behavior | Supports "what happened" |
-| **B: independent cross evidence** | Several mutually independent sources pointing to the same fact | Reduces single-source bias |
-| **C: mechanism and process evidence** | Causal chains, constraints, process records, reproducible experiments | Supports "why it happened" |
-| **D: professional second-hand judgment** | Expert interviews, research reports, industry analysis | Generates hypotheses or adds explanation |
-| **E: public opinion and narrative** | Trending topics, social media, press releases, a single case | Mainly for judging the distribution of consensus, not for proving truth on its own |
+| Public statements | Independent original statements on the same question and date, including coverage gaps | Speakers can differ from silent members or the wider field |
+| Expert opinion | Forecasts, polls and review records with a sampling method and breakdown by specialty | Decisions by practitioners can differ |
+| Institutional defaults | Applicable policy version, scope, exceptions, decision records | A rule cannot establish the beliefs of people following it |
+| Working assumptions | Budgets, hiring, procurement or product choices alongside feasible alternatives and constraints | A constrained choice does not reveal private beliefs |
+| Implied expectations | Asset, date, cash flows, risks, discount assumptions and a comparison | One price cannot uniquely identify expected growth or count people |
 
-Rules:
+For a working assumption, identify the rule or choice that depends on it and what would change if it were false. If compliance, sunk cost or lack of capacity could also explain conduct, state the observable constraint. Social discomfort can suggest dissent. It cannot settle the claim.
 
-- An A-level fact does not automatically prove a C-level mechanism;
-- Several sources that all reprint the same origin do not count as independent cross-checking;
-- A single counterexample can only refute an "absolute proposition"; it cannot establish an opposite rule on its own;
-- Label every dynamic data point with a time;
-- Internal information that cannot be publicly re-checked cannot be the sole pillar of an external conclusion.
+## Counting a majority
 
-Levels are assessed per claim, not assigned to a source as a whole. The same financial statement is level A on "what happened" and no better than C on "why it happened."
+Use a consistent unit. Deduplicate people and trace repeated articles to the original source. Keep support, opposition, an explicit lack of opinion, other known answers and nonresponse separate. Compare the same proposition. Rejecting a forecast of doubling is compatible with predicting growth.
 
-## 2. Fact/inference ledger
+**Known complete roster.** Let N be the population, k the number known to hold a particular view and u the number whose positions are unobserved. Counts must be mutually exclusive, nonnegative and sum to N across categories. Include explicit “no opinion” responses in the denominator and exclude them from unknown responses and opposition.
 
-| Judgment | Type | Evidence | Alternative explanation | Confidence | Status |
-|---|---|---|---|---|---|
-| …… | fact / inference / prediction | A/B/C… | …… | low / medium / high | confirmed / pending / refuted |
+- The possible share in the population ranges from k/N to (k+u)/N. These bounds reflect missing positions. They are distinct from a statistical confidence interval.
+- A strict majority requires floor(N/2)+1 people. If k reaches it, a majority is confirmed. If k+u falls short, a majority is impossible. Otherwise it remains unknown. Exactly half falls short. Compare counts before rounding.
+- If still undecided, floor(N/2)+1−k more people must explicitly take that side. Receiving that many replies alone offers no guarantee. Use the actual denominator and threshold for weighted votes, qualified majorities or valid ballots.
 
-It must be explicit which items are "seen" and which are "interpreted."
+**No complete roster.** Describe who was observed, who was missed, when and how participants were selected. Use design-appropriate estimates and uncertainty for representative surveys. Restrict convenience samples to observed cases. Search rankings, a single group and self-selected comments cannot establish population shares. Report an observed practice even when beliefs are unknown.
 
-### 2.1 Status labels for external facts
+## Match evidence to the proposition
 
-For each external fact the judgment depends on, assign one of three labels:
-
-| Label | Meaning | Use |
+| Proposition | Check first | Common error |
 |---|---|---|
-| **Verified** | A checkable source exists (raw data, filings, financial statements, public records) | Can enter the conclusion |
-| **Unverified** | From model memory, the user's account, hearsay, or industry rumor | Cannot be the sole pillar of a conclusion; state how to check it |
-| **Unknown** | Needed but missing | Leave the gap open; do not fill it with a guess |
+| Fact | Original record, units, dates, deduplication, numerator, denominator, missing cases and arithmetic | Generalizing beyond the record |
+| Cause | Assignment, sequence, baseline, concurrent changes, attrition, mechanism and strongest alternative | Reading causality from timing or covariance |
+| Forecast | Information then available, benchmark, interval or threshold, deadline and review cadence | Declaring a forecast fulfilled on a leading signal |
+| Preference | Who decides, what matters and the price they would pay | Letting data rank values for them |
 
-Rules:
+Check whether only people who reached a particular stage were recorded. Keep multiple branches open when entry is unknown. For rates, align units and time, compare within-group changes and group weights. Reweighting to a common mix can expose composition effects. Unmeasured confounding can remain. Compare completed observation windows or report incomplete follow-up.
 
-- Model memory is not verification. Numbers in training data can be out of date or misremembered; label every decisive number "unverified."
-- Facts the user states must be labeled too. Certainty in delivery is not correctness.
-- Anything about the user's own history, numbers, relationships, or motives may come only from what the user has actually said. Do not fill it in, do not infer it from context, and do not invent details to make the advice more concrete.
-- If a conclusion rests only on "unverified" facts, the conclusion itself can only be "unverified."
-- If something can be checked in a minute, give the method for checking it rather than leaving the user to discover it later.
+## Verify sources
 
-One-minute verification checklist:
+- **Verified** means a record was actually inspected and supports this wording. Give source, date and scope. Recompute pivotal figures where possible. Reading a report establishes what it reports first.
+- **Given premises** can support conditional deductions. Say “on the supplied figures.” Use personal history as told. Never add a career, finances or relationships. Leave unchecked external reports unverified.
+- **Unknown** means a key record is missing or inaccessible. Missing does not mean zero. Honor source restrictions. A rumor the audience cannot check cannot carry a public conclusion.
+- Track origin, sampling and incentives. Distinct publications can rely on the same source. One archive can contain independently collected measurements. Check the data generation process.
 
-1. Does this number have a primary source, or only a retelling?
-2. What is the measurement basis? Who is the denominator? What time period?
-3. Who published it, and what do they gain from that particular claim?
-4. If this fact were reversed, would my conclusion still hold?
+## A discriminating observation
 
-## 3. Triangulation
+Choose an outcome both sides would recognize. Hold the population and time fixed and write what each explanation predicts for that outcome. Start with accessible records. If predictions coincide, vary the observable, setting or time. When mechanisms can coexist, estimate contributions.
 
-Look first for three evidence chains of different kinds:
+Absence should reduce confidence only when an event was likely, observable and reliably recorded. One counterexample may refute a strict universal claim. Update probabilistic claims in light of the size of the miss, uncertainty and sample size. Check post-hoc patterns on independent data, a held-out period or a new test.
 
-1. **Fact chain**: what actually happened;
-2. **Mechanism chain**: why it happened;
-3. **Behavioral chain**: whether participants have already confirmed it through real action.
+For Deep work, preserve conflicting evidence and source dates in a compact record.
 
-When the three chains are independent of one another and point the same way, the judgment gets markedly stronger.
-
-## 4. Counter-evidence first
-
-Once a candidate exists, stop looking only for supporting material and ask first:
-
-- What is the strongest alternative explanation?
-- If the consensus is right, how else could the anomaly I see today be explained?
-- Which data point, if it appeared, would make me downgrade the judgment immediately?
-- Am I unwilling to update because of identity, interest, or past public statements?
-- Am I predicting an outcome, or only telling a mechanism story that cannot be verified?
-
-If you cannot say how you might be wrong, you do not yet have a qualified judgment.
-
-## 5. Predictions must carry checkpoints
-
-A judgment about the future must give at least:
-
-- a leading indicator;
-- interim milestones;
-- a deadline for latest verification;
-- a failure condition;
-- an update frequency.
-
-Do not use "right in the long run" to dodge repeated short-term failure. If getting the timetable wrong would itself change the decision, the timing error must count as a failed judgment.
-
-## 6. Distribution condition audit
-
-To show that something really is not a consensus, you can use seven kinds of material:
-
-1. representative surveys or interviews;
-2. mainstream product roadmaps and resource allocation;
-3. market pricing and position structure;
-4. hiring demand and organizational structure;
-5. policy, standards, and default processes;
-6. repeated framings in leading content;
-7. the actual behavior of frontline participants.
-
-Answer at least six questions:
-
-1. Who is the majority?
-2. How certain is the majority share?
-3. Do they explicitly believe the opposite proposition, or have they never thought about it?
-4. What are their real actions betting on?
-5. Is this view already the standard answer inside some sub-circle?
-6. Has the market already priced it in?
-
-### The three-reference-group test
-
-Take the same sentence to three different circles and say it once in each:
-
-- All three circles consider it common knowledge → not non-consensus;
-- None of the three has heard it → possibly just obscure;
-- Only one circle argues against it seriously and the other two consider it irrelevant → worth thinking further.
-
-## 7. "Uncomfortable to say" is only a thermometer
-
-Genuine non-consensus usually carries a social cost: the target group may see you as an outsider, naive, out of step, or as damaging an existing narrative.
-
-But note:
-
-- In circles where "against the mainstream" is itself an identity, dissent is rewarded instead;
-- A sentence that makes people uncomfortable may simply be arrogant or factually wrong;
-- The social cost must occur within the target reference group, not within an invented "majority."
-
-So discomfort can only signal "there may be a distribution gap here"; it cannot prove "you are right."
-
-## 8. Discriminating evidence
-
-The task is not to find material that supports you, but material that is "more likely under my explanation and less likely under the strongest opposing explanation."
-
-Example: a product fails, and there are two explanations—"too early" and "built wrong."
-
-- If it was only too early, you should observe: the core interaction holds up reliably in a controlled setting, early users are willing to use it repeatedly, and the main limit comes from cost or capacity;
-- If it was built wrong, you should observe: the basic task itself is unreliable.
-
-"The basic task is unreliable" is the discriminating evidence; it separates the two explanations at once.
-
-### When absence counts as evidence
-
-Absence counts as negative evidence only when it should have appeared at high probability if the opposing hypothesis were true, and when it would be observable. Otherwise "not seeing it" is just not seeing it.
+| Claim | Evidence, date and status | Supported scope | Strongest alternative | Next distinguishing result |
+|---|---|---|---|---|
+| One proposition per row | Link, file, premise or gap | Specify unit and denominator | Separate attributed views from hypotheses | State what would change the conclusion |

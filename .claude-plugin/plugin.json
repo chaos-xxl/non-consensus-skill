@@ -1,7 +1,7 @@
 {
   "name": "non-consensus",
-  "description": "一个让你赚取超额收益的 skill：判断一个观点是否真的是非共识，再决定押不押。",
-  "version": "1.4.0",
+  "description": "审计一条判断相对谁有分歧，找出能区分两种解释的证据，再决定值得押上什么。",
+  "version": "2.0.0",
   "author": {
     "name": "Chaos Xue",
     "url": "https://github.com/chaos-xxl"
