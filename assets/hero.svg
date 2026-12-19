@@ -1,55 +1,35 @@
-<svg width="1280" height="500" viewBox="0 0 1280 500" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .ink   { fill: #16181A; }
-      .muted { fill: #6D6C63; }
-      .rule  { stroke: #C3C2B8; stroke-width: 1; }
-      .zh-d  { font-family: 'Songti SC','Source Han Serif SC','Noto Serif CJK SC',serif; }
-      .zh-s  { font-family: 'PingFang SC','Noto Sans CJK SC',sans-serif; }
-      .lat   { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }
-    </style>
-  </defs>
-
-  <rect width="1280" height="500" fill="#E8E7E1"/>
-
-  <!-- 左侧 -->
-  <text class="zh-s muted" x="72" y="150" font-size="14.5">非共识 · Non-Consensus</text>
-
-  <text class="zh-d ink" x="70" y="224" font-size="46" font-weight="600">一起亏，</text>
-  <text class="zh-d ink" x="70" y="278" font-size="46" font-weight="600">还是一个人赚。</text>
-
-  <line class="rule" x1="72" y1="308" x2="430" y2="308"/>
-
-  <text class="zh-s muted" x="72" y="340" font-size="15">非共识不保证你更对，</text>
-  <text class="zh-s muted" x="72" y="364" font-size="15">它只决定结果归谁。</text>
-
-  <!-- 表格框架 -->
-  <text class="zh-s muted" x="520" y="104" font-size="13">共识</text>
-  <text class="zh-s ink"   x="872" y="104" font-size="13">非共识</text>
-  <line class="rule" x1="520" y1="118" x2="1200" y2="118"/>
-  <line class="rule" x1="520" y1="266" x2="1200" y2="266"/>
-  <line class="rule" x1="520" y1="412" x2="1200" y2="412"/>
-  <line class="rule" x1="856" y1="118" x2="856" y2="412"/>
-
-  <text class="zh-s muted" x="496" y="190" font-size="13" text-anchor="end">对</text>
-  <text class="zh-s muted" x="496" y="338" font-size="13" text-anchor="end">错</text>
-
-  <!-- 高亮格：非共识 × 对，向外溢出 8px -->
-  <rect x="856" y="110" width="352" height="164" fill="#16332B"/>
-  <text class="zh-d" x="890" y="194" font-size="28" fill="#F1EFE6">赚取超额收益</text>
-  <text class="lat" x="890" y="221" font-size="12.5" fill="#8CA396">excess return</text>
-
-  <!-- 共识 × 对 -->
-  <text class="zh-d ink" x="548" y="194" font-size="28">赚取平均收益</text>
-  <text class="lat muted" x="548" y="221" font-size="12.5">average return</text>
-
-  <!-- 共识 × 错 -->
-  <text class="zh-d ink" x="548" y="342" font-size="28">和大家一起亏</text>
-  <text class="lat muted" x="548" y="369" font-size="12.5">shared loss</text>
-
-  <!-- 非共识 × 错 -->
-  <text class="zh-d ink" x="890" y="342" font-size="28">只有你一个人亏</text>
-  <text class="lat muted" x="890" y="369" font-size="12.5">you lose alone</text>
-
-  <text class="zh-s muted" x="520" y="446" font-size="14">多数自称为非共识的判断，落在右下。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="444" viewBox="0 0 1200 444" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">你的判断，值得押上什么？</title>
+<desc id="desc">先比较事前判断，再核对证据。多数和少数都可能正确，行动另算。</desc>
+<rect x="0" y="0" width="1200" height="444" fill="#eeeDE7"/>
+<rect x="0" y="0" width="1200" height="63" fill="#eeeDE7"/>
+<circle cx="51" cy="36" r="8" fill="#153F32"/>
+<text x="71" y="42" fill="#153F32" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="600" font-size="18" text-anchor="start" letter-spacing="1.1">NON-CONSENSUS</text>
+<text x="1154" y="42" fill="#4e5b53" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" font-size="17" text-anchor="end" letter-spacing="1.2">非共识   /   02</text>
+<path d="M44 64L1156 64" fill="none" stroke="#172923" stroke-width="1.7"/>
+<text x="43" y="185" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="64" text-anchor="start" letter-spacing="0">你的判断，</text>
+<text x="43" y="267" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="61" text-anchor="start" letter-spacing="0">值得押上什么？</text>
+<path d="M48 314L128 314" fill="none" stroke="#aa4c30" stroke-width="5"/>
+<text x="48" y="358" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="25" text-anchor="start" letter-spacing="0">谁有分歧，哪条证据算数，</text>
+<text x="48" y="394" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="25" text-anchor="start" letter-spacing="0">今天还值得做吗？</text>
+<text x="753.5" y="111" fill="#172923" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="22" text-anchor="middle" letter-spacing="0">与多数人一致</text>
+<text x="1022.5" y="111" fill="#172923" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="22" text-anchor="middle" letter-spacing="0">与多数人相反</text>
+<path d="M510 135L1156 135" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M510 265L1157 265" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M510 395L1156 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M619 135L619 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M888 135L888 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<rect x="888" y="135" width="269" height="130" fill="#153F32"/>
+<text x="561" y="194" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">证据</text>
+<text x="561" y="221" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">充分</text>
+<text x="561" y="324" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">证据</text>
+<text x="561" y="351" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">待补</text>
+<text x="753.5" y="191" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="0">共识成立</text>
+<text x="753.5" y="230" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="21" text-anchor="middle" letter-spacing="0">适用到哪里？</text>
+<text x="1022.5" y="191" fill="#fffdf6" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="0">可信非共识</text>
+<text x="1022.5" y="230" fill="#d7e7d8" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="21" text-anchor="middle" letter-spacing="0">还来得及行动吗？</text>
+<text x="753.5" y="321" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="0">流行判断</text>
+<text x="753.5" y="360" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="21" text-anchor="middle" letter-spacing="0">依据有多扎实？</text>
+<text x="1022.5" y="321" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="0">少数假设</text>
+<text x="1022.5" y="360" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="21" text-anchor="middle" letter-spacing="0">什么会推翻它？</text>
 </svg>

@@ -1,216 +1,97 @@
-<img src="assets/hero-en.svg" alt="Non-Consensus: relative to whom, as of when, under what conditions" width="100%">
+<img src="assets/hero-en.svg" alt="What is this bet worth? Compare the group's expectations with the strength of the evidence, then decide whether to act." width="100%">
 
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-E8B44A?style=flat-square" alt="License"></a>
-  <img src="https://img.shields.io/badge/format-SKILL.md-E8B44A?style=flat-square" alt="Format">
-  <img src="https://img.shields.io/badge/runtime-Claude%20%7C%20Kiro-E8B44A?style=flat-square" alt="Runtime">
-  <img src="https://img.shields.io/badge/docs-zh%20%7C%20en-E8B44A?style=flat-square" alt="Docs">
-</p>
-
-**English** · [中文](README.md)
+**English** · [中文](README.md)　|　[Install](#install) · [Examples](skills/non-consensus-en/references/examples.md) · [Evaluation](evals/results-2.0.md) · [Changes](CHANGELOG.md)
 
 # Non-Consensus
 
-**A skill for earning excess returns.**
+**“Our supplier says orders tripled. Can I write that customers are buying the product?”**
 
-It does not teach contrarianism. It puts a claim through a checkup: non-consensus relative to whom, as of when, under what conditions, backed by what evidence, changing what decision, and what fact would prove it wrong.
+First ask **how many of those orders were reorders**.
 
-Excess return only exists in the gap where most people don't believe it yet and you might be right. So establish that the gap exists before deciding to bet on it.
+One brand tries three products and places an initial order for each. Another launches one product and restocks twice. Both generate three orders for the supplier. The first may have sold nothing to customers.
 
-## 30 seconds
+This skill helps you find and test a claim. Start with a few observations, a thesis or a decision. Look for evidence that would change your mind. A well-supported consensus is a useful answer too.
 
-<img src="assets/demo-en.gif" alt="Demo: asked to sharpen a pitch, the first line says the sentence doesn't hold up" width="100%">
+## From a headline to a ledger
 
-One request, two answers:
+<img src="assets/demo-en.gif" alt="Illustration. The prior period has 70 first orders and 30 reorders. Add 200 first orders or 200 reorders. Each case has 300 orders in total." width="100%">
 
-| | A generic answer | This skill |
-|---|---|---|
-| First line | "General agents are the trend — here are three points…" | "What needs fixing isn't the persuasiveness. It's whether the sentence holds up." |
-| What you get | A better argument | A sharper claim, plus a criterion that would make you change your mind |
-| In three months | It falls apart under follow-up questions | You have a judgment you can check against data |
+The two hypothetical ledgers tell different stories. If brands are trying more ideas, look for first orders on new products. If customers are buying steadily, check repeat orders for the same product against retail sales, inventory and returns. **The answer changes whom you interview.** Find teams that stopped before launch in the first case and distributors who kept restocking in the second.
 
-## Why this exists
-
-"I have a non-consensus view" is usually an opening line, not a judgment. Most of what gets called non-consensus falls into five buckets:
-
-| It looks like | It actually is |
-|---|---|
-| Obscurity | People don't disagree; they never cared |
-| Preference | "I prefer this" written as "the world must work this way" |
-| In-group consensus | Settled inside a subculture, merely unheard of outside it |
-| An expired insight | Once sharp, now absorbed into products or capital allocation |
-| Posture | No object, deadline, condition, or mechanism — nothing to test |
-
-None of these confer an edge. Telling them apart takes a procedure, not a sharper instinct.
-
-## When to use it
-
-It earns its keep at the moment **a judgment has to be settled against reality**:
-
-- You hold a view the mainstream rejects, and acting on it costs money, time, a job, or reputation
-- Someone is selling you a "non-consensus" story and you have to decide whether to follow
-- A team has argued for weeks, both sides have examples, and neither can move the other
-- You want to publish a conclusion nobody has made, but aren't sure the evidence carries it
-- You're post-mortem-ing a judgment that failed and need to know whether the error was factual, mechanical, temporal, or scoping
-- You need to fence a claim so it doesn't fall apart under three questions in a review
-
-Where it fits poorly:
-
-- Finding a new direction — it audits judgments, it doesn't do reconnaissance
-- Getting support — it trades encouragement for conditions and costs
-- Execution questions: given a goal, find a method. The framework has nothing to add
-- Not enough material yet — it will say so plainly. That's not evasion
-
-## How it judges
-
-**Two gates.**
-
-- **Distribution**: the target group mostly disbelieves the claim, or says otherwise while betting against it. Budgets, hiring, roadmaps and positions are more honest than statements.
-- **Truth**: the claim is closer to fact than the mainstream view. That requires first-hand evidence, a clear mechanism, and a falsifiable boundary.
-
-Cross the two and you get four states: non-consensus and right earns excess return; non-consensus and wrong means you lose alone; consensus and right earns the average; consensus and wrong means everyone loses together.
-
-**Clearing both gates is still not enough.** A judgment can be non-consensus, correct, and worth nothing:
-
-```
-non-consensus value ≈ distribution gap
-                    × truth support
-                    × consequence
-                    × actionability
-                    × window
-```
-
-It's multiplicative, so the weakest factor dominates. "Few people believe it" cannot compensate for thin evidence, and "I was right" cannot camouflage a claim that changes no decision. Being right but late, small, or unable to execute is the more common failure.
-
-## Lifecycle
-
-<img src="assets/lifecycle-en.svg" alt="Six stages: invisible, fringe, controversy, inflection, consensus, priced in" width="100%">
-
-Controversy is not the childhood of a non-consensus view; it's middle age. Public argument means the evidence is already strong enough to move some participants, and the window is already closing. Look for non-consensus in trending topics and launch events and you'll mostly find late consensus.
-
-## What it won't do
-
-Limits are more useful than capabilities.
-
-- **It won't invent a conclusion.** "No credible non-consensus found" is a valid answer. Discovery mode may return zero candidates rather than pad the list.
-- **It won't give you a composite score.** Distribution status, epistemic strength, decision value and window are reported separately. Unknowns stay unknown instead of being folded into a number that looks precise.
-- **It won't substitute for evidence.** A plausible mechanism is not evidence; several sources quoting the same origin are not independent corroboration.
-- **It won't make open-ended predictions.** Any forward-looking claim needs a leading indicator, a milestone, a deadline, and a failure condition.
-- **It won't do voice.** It outputs a Claim Packet. Headlines, narrative and rhetoric belong to whatever writing method you run downstream.
+Agreement on direction can hide a disagreement that matters. Ten people expect a speedup. Some expect two seconds per order, others two minutes. If you need thirty seconds to break even, a show of hands on “Will it be faster?” wastes the vote.
 
 ## Install
 
-**As a plugin (one line)**
+Pick a language and an installation method. The runtime uses Markdown, requires no Python and does not automatically write personal records or schedule reminders.
 
-```
-/plugin marketplace add chaos-xxl/non-consensus-skill
-/plugin install non-consensus@chaos-skills
-```
+### Copy the complete folder
 
-That installs the Chinese edition. For English, use the manual path below with `skills/non-consensus-en`.
+From source, copy [skills/non-consensus-en](skills/non-consensus-en). From a single-language ZIP, extract and copy the enclosed `non-consensus-en` folder. Keep `SKILL.md`, `references/` and `lenses/` together. For Chinese use [non-consensus](skills/non-consensus).
 
-**Manual · Claude Code / desktop**
+| Host | Destination inside the project | Check |
+|---|---|---|
+| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/non-consensus-en/` | Invoke `$non-consensus-en` in that project |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/non-consensus-en/` | Look for `/non-consensus-en` in a fresh session |
+| [Kiro](https://kiro.dev/docs/skills/) | `.kiro/skills/non-consensus-en/` | Inspect the skills list. For a custom CLI agent check [resources](https://kiro.dev/docs/cli/skills/) |
 
-```bash
-git clone https://github.com/chaos-xxl/non-consensus-skill.git
-mkdir -p ~/.claude/skills
-cp -r non-consensus-skill/skills/non-consensus-en ~/.claude/skills/
-```
-
-For a single project, copy `skills/non-consensus-en` into that project's `.claude/skills/`.
-
-**Kiro**
+For example, run this from your target project if you extracted the full source next to it as `non-consensus-skill-2.0.0`. To upgrade, move the previous skill folder outside the scan path first. This keeps a backup and avoids stale files.
 
 ```bash
-cp -r non-consensus-skill/skills/non-consensus-en ~/.kiro/skills/
+mkdir -p .agents/skills
+test ! -e .agents/skills/non-consensus-en && cp -R ../non-consensus-skill-2.0.0/skills/non-consensus-en .agents/skills/
 ```
 
-If you prefer steering files, save `SKILL.md` as `~/.kiro/steering/non-consensus.md` and reference it with `#non-consensus`.
+### Claude Code plugin
 
-> Working in Chinese? Install `skills/non-consensus` instead. Same methodology, and the Chinese version is the source of truth — the English one is a faithful translation of it.
+Open Claude Code at the full source root. Add the local marketplace once, then install your preferred language.
 
-## Read before installing
-
-Nothing to install to judge whether it's worth installing:
-
-- [SKILL.md](skills/non-consensus-en/SKILL.md) — 11 hard rules and the triage, about 170 lines
-- [references/examples.md](skills/non-consensus-en/references/examples.md) — four full worked outputs, the closest thing to what you'd actually get
-- [evals/cases.md](evals/cases.md) — nine regression cases, with what passes and what fails spelled out
-
-## Usage
-
-Just describe the task. You don't have to name the skill.
-
-```
-Find me 3 genuinely non-consensus, testable conclusions in these interviews
-and competitor notes. Map the consensus first; don't force a contrarian take.
+```text
+/plugin marketplace add ./
+/plugin install non-consensus-en@chaos-skills
 ```
 
-```
-Audit this claim: "The moat in LLMs is data, not models."
-Tell me who it's non-consensus relative to, whether the evidence holds,
-how it could be falsified, and how to restate it more precisely.
-```
+For Chinese, use `/plugin install non-consensus@chaos-skills`. If you already have a marketplace with this name, check the source and version first. Once this version is published remotely you can use `/plugin marketplace add chaos-xxl/non-consensus-skill` in place of the first line. A local candidate does not update GitHub.
 
-```
-The industry is arguing A versus B. Check whether both sides share a false
-premise, and reframe the question into something more precise and testable.
-```
+Start a fresh session. Clients may display `/non-consensus-en` or `/non-consensus-en:non-consensus-en`. Marketplace entries are separate. Loading the full repository as a plugin directly may expose both languages through the default directory scan. See the [Claude Code manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference).
 
-```
-Turn this B-grade candidate into a two-week experiment:
-leading indicator, failure condition, review date.
-```
+## Try it
 
-It routes to one of five modes on its own: discovery, audit, reframe, decision, expression. Depth defaults to Lite (minimum analysis needed); ask for a full study or an exhaustive set of candidates to get the complete consensus map and evidence ledger.
+> Here are our interviews and tickets from last quarter. Find one anomaly worth pursuing. If you could get just one more table, what would you ask for? What would make you drop your explanation?
 
-## What's inside
+> Everyone says this feature saves time. I want to roll it out next week. Separate the evidence for time saved from the case for a rollout. Which claim can we already settle?
 
-```
-non-consensus-skill/
-├── .claude-plugin/                # plugin and marketplace manifests
-├── assets/                        # hero, lifecycle, two demo GIFs
-├── CHANGELOG.md
-├── skills/non-consensus/          # Chinese, the source of truth
-│   ├── SKILL.md                   # entry: 11 hard rules, routing, triage, five modes, Lite/Deep output, grades, upgrade path
-│   ├── references/
-│       ├── examples.md            # four canonical output shapes: reject, reframe, B-grade, zero result
-│       ├── concepts.md            # four variables, two gates, layers of consensus, steelmanning, adjacent concepts
-│       ├── lifecycle-and-sources.md  # six stages, four core sources, five extended sources
-│       ├── discovery.md           # Step 0–5, twelve anomaly scans, twelve reframing operators
-│       ├── validation.md          # evidence levels, fact/inference ledger, fact status labels, distribution audit
-│       ├── pseudo-consensus.md    # fifteen types of fake non-consensus, eight sources of self-deception
-│       ├── grading.md             # six gates, weak-link scoring, four grades, upgrade path and stop conditions
-│       └── output-protocols.md    # output per mode, full checklist, rewrite-increment rule, organizational settings
-│   └── lenses/                    # scene lenses: equity / application — parameters only
-├── skills/non-consensus-en/       # English translation, same eight references
-│   ├── SKILL.md
-│   └── references/
-└── evals/cases.md                 # nine regression cases, including two where the framework must not be used
-```
+> Review the prediction using last year's deadline. Tell me what I got right and where the definition shifted. End with two sentences I can read aloud.
 
-`SKILL.md` is the entry point at roughly 170 lines; `references/` is read on demand. Triggering the skill doesn't pull an 800-line methodology into context.
+Straightforward summaries, translations, copyedits and execution requests keep their requested form. For work requiring judgment, combine these modes as useful.
 
-`evals/` never runs at use time. It exists so a change to the skill can be checked for regression: nine cases, each pass or fail, no partial credit.
+| Mode | What you get |
+|---|---|
+| Discover | A lead worth testing. The number of supported findings may be zero |
+| Audit | Who expected what, when, and which parts of the claim survive scrutiny |
+| Reframe | A shared premise or differing goals, plus a question both sides can test |
+| Decide | Compare current practice, a test, acting now and walking away. Include the cost of learning |
+| Express | A line for a pitch, article or review that preserves the limits of the evidence |
 
-## Design principles
+Brief by default. Full research and consequential, hard-to-reverse decisions call for deeper checks. Ask for `show-stages` to see the evidence, arithmetic and comparisons. Ask for a [Claim Packet](skills/non-consensus-en/references/output-protocols.md) for a writing handoff. The requested output length still applies.
 
-1. **Zero results is allowed.** Any method that must produce a striking conclusion will start manufacturing fake ones — including this one.
-2. **Discovery and verification are separate.** One batch of material can generate hypotheses; without independent verification they stay labeled as speculative.
-3. **Evidence is judged per claim.** The same earnings report is A-grade evidence for "what happened" and C-grade at best for "why it happened."
-4. **Counter-evidence first.** Look for the strongest alternative explanation before collecting support. If you can't say how you might be wrong, you don't have a judgment yet.
-5. **Output is downstream of truth.** A writing preference cannot revise the assessment — an article needing a conclusion doesn't upgrade a C-grade guess to an A-grade finding.
-6. **External facts carry a status.** Verified, unverified, and unknown are written separately. Model memory is not verification, and neither is a confident user.
-7. **Triage before analysis.** Trade-offs, execution questions and thin material don't get the framework — say plainly that this isn't a non-consensus question.
-8. **B-grade is not failure.** Most good work happens at B-grade: reversible, capped, flip-condition experiments rather than waiting for A. Waiting for A usually means missing the window.
-9. **Rewrites must justify themselves.** If you restate a claim, say what testable content the new version adds — a boundary, an observable consequence, or a failure condition. If you can't name one, don't rewrite it.
+## Three separate questions
 
-## Composition
+1. **Who disagrees?** Compare what the same group expected about the same outcome before the result was known. Separate opposition, explicitly having no view and missing replies. A binding rule can explain conduct without revealing beliefs.
+2. **What holds up?** Check observations against original records, causes against comparisons and predictions against their original dates and measures. An anomaly that generates a hypothesis needs an independent test.
+3. **Is it worth acting on now?** Identify who benefits, how long the opportunity lasts and the maximum loss. A correct call can arrive too late. A widely shared view can still be worth acting on.
 
-Run alongside a writing method (for example `chaos-writing-style`), this skill provides only the Claim Packet; the downstream method must not redo the truth assessment. Equally, a writing rule like "there must be a non-consensus" cannot override "zero results is allowed."
+**In 2.0, A/B/C grade the evidence for one proposition.** A means well supported. B has support with a crucial test outstanding. C is exploratory. Use “refuted” for decisive contrary evidence and “unknown” for a missing basis. Credible non-consensus also requires a documented opposing majority or a contrary working assumption that actually drives decisions. Leave the matrix open when prevalence is unknown. Keep legacy grades intact and [reassess from original records](skills/non-consensus-en/references/grading.md).
 
-## License
+## When a view changes
+
+<img src="assets/lifecycle-en.svg" alt="Six possible states include unseen, fringe, contested, turning, consensus and priced in or institutionalized. A group may skip or revisit a state." width="100%">
+
+A minority view can become a consensus. The first person to recognize a change, the first to act and the person who captures the gains may be three different people. Keep dated records to tell them apart.
+
+## Go deeper
+
+- Start with [SKILL.md](skills/non-consensus-en/SKILL.md). Eight references load as needed. See [twelve ways to investigate an anomaly](skills/non-consensus-en/references/discovery.md), [distribution checks](skills/non-consensus-en/references/validation.md) and [common errors](skills/non-consensus-en/references/pseudo-consensus.md).
+- For specific rules, see the lenses on [public-market holdings](skills/non-consensus-en/lenses/equity.md) and [mainland Chinese college admissions](skills/non-consensus-en/lenses/application.md). Check the rules that apply at the time. No returns or admissions are guaranteed.
+- Use the [regression prompts and blind comparison tools](evals/README.md) when editing the skill. The prompts are separate from runtime examples. Known cases cannot establish real-world decision quality or automatic selection rates.
 
 [MIT](LICENSE) © 2026 Chaos Xue
-
-Distilled from the author's own methodology notes. Case studies and source material are not part of this repository.

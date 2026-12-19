@@ -1,50 +1,31 @@
-<svg width="1176" height="392" viewBox="0 0 1176 392" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .ink   { fill: #16181A; }
-      .muted { fill: #6D6C63; }
-      .rule  { stroke: #C3C2B8; stroke-width: 1; }
-      .serif { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }
-      .sans  { font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; }
-    </style>
-  </defs>
-
-  <rect width="1176" height="392" fill="#E8E7E1"/>
-
-  <text class="serif ink" x="72" y="74" font-size="28" font-weight="600">The lifecycle of a non-consensus view</text>
-  <text class="sans muted" x="72" y="102" font-size="14">It destroys itself. Further right: stronger evidence, smaller window.</text>
-
-  <line class="rule" x1="72" y1="130" x2="1104" y2="130"/>
-
-  <text class="sans muted" x="72" y="160" font-size="11">01</text>
-  <text class="sans ink"   x="72" y="188" font-size="15.5">Invisible</text>
-  <rect x="72"  y="202" width="152" height="104" fill="#B6B4A8"/>
-  <text class="sans muted" x="72" y="332" font-size="12">widest window</text>
-
-  <text class="sans muted" x="248" y="160" font-size="11">02</text>
-  <text class="sans ink"   x="248" y="188" font-size="15.5">Fringe</text>
-  <rect x="248" y="222" width="152" height="84" fill="#A5A396"/>
-  <text class="sans muted" x="248" y="332" font-size="12">wide</text>
-
-  <text class="sans" x="424" y="160" font-size="11" fill="#2C5A46">03</text>
-  <text class="sans" x="424" y="188" font-size="15.5" fill="#1B4436">Controversy</text>
-  <rect x="424" y="242" width="152" height="64" fill="#16332B"/>
-  <text class="sans" x="424" y="332" font-size="12" fill="#2C5A46">starts closing</text>
-
-  <text class="sans muted" x="600" y="160" font-size="11">04</text>
-  <text class="sans ink"   x="600" y="188" font-size="15.5">Inflection</text>
-  <rect x="600" y="266" width="152" height="40" fill="#8B897D"/>
-  <text class="sans muted" x="600" y="332" font-size="12">closing fast</text>
-
-  <text class="sans muted" x="776" y="160" font-size="11">05</text>
-  <text class="sans ink"   x="776" y="188" font-size="15.5">Consensus</text>
-  <rect x="776" y="286" width="152" height="20" fill="#5C5A52"/>
-  <text class="sans muted" x="776" y="332" font-size="12">nearly shut</text>
-
-  <text class="sans muted" x="952" y="160" font-size="11">06</text>
-  <text class="sans ink"   x="952" y="188" font-size="15.5">Priced in</text>
-  <rect x="952" y="303" width="152" height="3" fill="#3A3934"/>
-  <text class="sans muted" x="952" y="332" font-size="12">shut</text>
-
-  <text class="sans muted" x="72" y="368" font-size="13">Trending topics, launch events and media arguments mostly sit after the controversy stage. Look there and you find late consensus.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Six states of a claim</title>
+<desc id="desc">Groups may skip or revisit a state. Check each population separately.</desc>
+<rect x="0" y="0" width="1200" height="380" fill="#eeeDE7"/>
+<rect x="0" y="0" width="1200" height="63" fill="#eeeDE7"/>
+<circle cx="51" cy="36" r="8" fill="#153F32"/>
+<text x="71" y="42" fill="#153F32" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="600" font-size="18" text-anchor="start" letter-spacing="1.1">SIX STATES</text>
+<text x="1154" y="42" fill="#4e5b53" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" font-size="17" text-anchor="end" letter-spacing="1.2">OBSERVATIONS   /   TIME</text>
+<path d="M44 64L1156 64" fill="none" stroke="#172923" stroke-width="1.7"/>
+<path d="M44 217L1156 217" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M407 86L407 360" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M793 86L793 360" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<circle cx="61" cy="131" r="6" fill="#aa4c30"/>
+<text x="82" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Unseen</text>
+<text x="54" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Has anyone checked?</text>
+<circle cx="442" cy="131" r="6" fill="#aa4c30"/>
+<text x="463" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Fringe</text>
+<text x="435" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Who tried it twice?</text>
+<circle cx="829" cy="131" r="6" fill="#aa4c30"/>
+<text x="850" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Contested</text>
+<text x="822" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Do predictions diverge?</text>
+<circle cx="61" cy="276" r="6" fill="#aa4c30"/>
+<text x="82" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Turning</text>
+<text x="54" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">What actually changed?</text>
+<circle cx="442" cy="276" r="6" fill="#aa4c30"/>
+<text x="463" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Consensus</text>
+<text x="435" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Who now agrees?</text>
+<circle cx="829" cy="276" r="6" fill="#aa4c30"/>
+<text x="850" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="35" text-anchor="start" letter-spacing="0">Priced in</text>
+<text x="822" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Which terms reflect it?</text>
 </svg>

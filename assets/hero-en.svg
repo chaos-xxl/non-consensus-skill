@@ -1,51 +1,35 @@
-<svg width="1280" height="500" viewBox="0 0 1280 500" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .ink   { fill: #16181A; }
-      .muted { fill: #6D6C63; }
-      .rule  { stroke: #C3C2B8; stroke-width: 1; }
-      .serif { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif; }
-      .sans  { font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; }
-    </style>
-  </defs>
-
-  <rect width="1280" height="500" fill="#E8E7E1"/>
-
-  <!-- left -->
-  <text class="sans muted" x="72" y="150" font-size="13" letter-spacing="0.8">NON-CONSENSUS</text>
-
-  <text class="serif ink" x="70" y="224" font-size="48" font-weight="600">Lose together,</text>
-  <text class="serif ink" x="70" y="278" font-size="48" font-weight="600">or win alone.</text>
-
-  <line class="rule" x1="72" y1="308" x2="430" y2="308"/>
-
-  <text class="sans muted" x="72" y="340" font-size="14.5">Being non-consensus doesn't make you right.</text>
-  <text class="sans muted" x="72" y="364" font-size="14.5">It only decides who owns the result.</text>
-
-  <!-- table frame -->
-  <text class="sans muted" x="520" y="104" font-size="12.5">Consensus</text>
-  <text class="sans ink"   x="872" y="104" font-size="12.5">Non-consensus</text>
-  <line class="rule" x1="520" y1="118" x2="1200" y2="118"/>
-  <line class="rule" x1="520" y1="266" x2="1200" y2="266"/>
-  <line class="rule" x1="520" y1="412" x2="1200" y2="412"/>
-  <line class="rule" x1="856" y1="118" x2="856" y2="412"/>
-
-  <text class="sans muted" x="496" y="190" font-size="12.5" text-anchor="end">Right</text>
-  <text class="sans muted" x="496" y="338" font-size="12.5" text-anchor="end">Wrong</text>
-
-  <!-- highlight: non-consensus x right -->
-  <rect x="856" y="110" width="352" height="164" fill="#16332B"/>
-  <text class="serif" x="890" y="192" font-size="30" fill="#F1EFE6">Excess return</text>
-  <text class="sans"  x="890" y="219" font-size="12" fill="#8CA396" letter-spacing="0.4">only you get it</text>
-
-  <text class="serif ink" x="548" y="192" font-size="30">Average return</text>
-  <text class="sans muted" x="548" y="219" font-size="12" letter-spacing="0.4">what the crowd gets</text>
-
-  <text class="serif ink" x="548" y="340" font-size="30">Everyone loses</text>
-  <text class="sans muted" x="548" y="367" font-size="12" letter-spacing="0.4">shared, and expected</text>
-
-  <text class="serif ink" x="890" y="340" font-size="30">You lose alone</text>
-  <text class="sans muted" x="890" y="367" font-size="12" letter-spacing="0.4">nobody shares it</text>
-
-  <text class="sans muted" x="520" y="446" font-size="13.5">Most claims of non-consensus land bottom-right.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="444" viewBox="0 0 1200 444" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">What is this bet worth?</title>
+<desc id="desc">Cross the group’s prior view with the strength of the evidence. Value the decision separately.</desc>
+<rect x="0" y="0" width="1200" height="444" fill="#eeeDE7"/>
+<rect x="0" y="0" width="1200" height="63" fill="#eeeDE7"/>
+<circle cx="51" cy="36" r="8" fill="#153F32"/>
+<text x="71" y="42" fill="#153F32" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="600" font-size="18" text-anchor="start" letter-spacing="1.1">NON-CONSENSUS</text>
+<text x="1154" y="42" fill="#4e5b53" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" font-size="17" text-anchor="end" letter-spacing="1.2">JUDGMENT   /   02</text>
+<path d="M44 64L1156 64" fill="none" stroke="#172923" stroke-width="1.7"/>
+<text x="43" y="185" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="61" text-anchor="start" letter-spacing="-1.7">What is this</text>
+<text x="43" y="267" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="57" text-anchor="start" letter-spacing="-1.3">bet worth?</text>
+<path d="M48 314L128 314" fill="none" stroke="#aa4c30" stroke-width="5"/>
+<text x="48" y="358" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Who disagrees? What holds up?</text>
+<text x="48" y="394" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">Is it still worth acting on?</text>
+<text x="753.5" y="111" fill="#172923" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="22" text-anchor="middle" letter-spacing="0">With the majority</text>
+<text x="1022.5" y="111" fill="#172923" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="22" text-anchor="middle" letter-spacing="0">Against the majority</text>
+<path d="M510 135L1156 135" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M510 265L1157 265" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M510 395L1156 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M619 135L619 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M888 135L888 395" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<rect x="888" y="135" width="269" height="130" fill="#153F32"/>
+<text x="561" y="194" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Strong</text>
+<text x="561" y="221" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">evidence</text>
+<text x="561" y="324" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Open</text>
+<text x="561" y="351" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">questions</text>
+<text x="753.5" y="191" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="28" text-anchor="middle" letter-spacing="-0.4">Consensus</text>
+<text x="753.5" y="230" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="20" text-anchor="middle" letter-spacing="0">Where does it apply?</text>
+<text x="1022.5" y="191" fill="#fffdf6" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="28" text-anchor="middle" letter-spacing="-0.4">Credible dissent</text>
+<text x="1022.5" y="230" fill="#d7e7d8" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="20" text-anchor="middle" letter-spacing="0">Is there time to act?</text>
+<text x="753.5" y="321" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="28" text-anchor="middle" letter-spacing="-0.4">Popular claim</text>
+<text x="753.5" y="360" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="20" text-anchor="middle" letter-spacing="0">Check its basis</text>
+<text x="1022.5" y="321" fill="#172923" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="28" text-anchor="middle" letter-spacing="-0.4">Minority thesis</text>
+<text x="1022.5" y="360" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="450" font-size="20" text-anchor="middle" letter-spacing="0">Try to disprove it</text>
 </svg>

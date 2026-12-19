@@ -1,56 +1,31 @@
-<svg width="1176" height="392" viewBox="0 0 1176 392" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .ink   { fill: #16181A; }
-      .muted { fill: #6D6C63; }
-      .rule  { stroke: #C3C2B8; stroke-width: 1; }
-      .zh-d  { font-family: 'Songti SC','Source Han Serif SC','Noto Serif CJK SC',serif; }
-      .zh-s  { font-family: 'PingFang SC','Noto Sans CJK SC',sans-serif; }
-    </style>
-  </defs>
-
-  <rect width="1176" height="392" fill="#E8E7E1"/>
-
-  <text class="zh-d ink" x="72" y="74" font-size="27" font-weight="600">非共识的生命周期</text>
-  <text class="zh-s muted" x="72" y="102" font-size="14">它会自我消灭。越往后，证据越强，窗口越小。</text>
-
-  <line class="rule" x1="72" y1="130" x2="1104" y2="130"/>
-
-  <!-- 01 -->
-  <text class="zh-s muted" x="72" y="160" font-size="11">01</text>
-  <text class="zh-s ink"   x="72" y="188" font-size="16">不可见期</text>
-  <rect x="72"  y="202" width="152" height="104" fill="#B6B4A8"/>
-  <text class="zh-s muted" x="72" y="332" font-size="12">窗口最大</text>
-
-  <!-- 02 -->
-  <text class="zh-s muted" x="248" y="160" font-size="11">02</text>
-  <text class="zh-s ink"   x="248" y="188" font-size="16">边缘期</text>
-  <rect x="248" y="222" width="152" height="84" fill="#A5A396"/>
-  <text class="zh-s muted" x="248" y="332" font-size="12">较大</text>
-
-  <!-- 03 争议期 -->
-  <text class="zh-s" x="424" y="160" font-size="11" fill="#2C5A46">03</text>
-  <text class="zh-s" x="424" y="188" font-size="16" fill="#1B4436">争议期</text>
-  <rect x="424" y="242" width="152" height="64" fill="#16332B"/>
-  <text class="zh-s" x="424" y="332" font-size="12" fill="#2C5A46">开始收窄</text>
-
-  <!-- 04 -->
-  <text class="zh-s muted" x="600" y="160" font-size="11">04</text>
-  <text class="zh-s ink"   x="600" y="188" font-size="16">转折期</text>
-  <rect x="600" y="266" width="152" height="40" fill="#8B897D"/>
-  <text class="zh-s muted" x="600" y="332" font-size="12">快速收窄</text>
-
-  <!-- 05 -->
-  <text class="zh-s muted" x="776" y="160" font-size="11">05</text>
-  <text class="zh-s ink"   x="776" y="188" font-size="16">共识期</text>
-  <rect x="776" y="286" width="152" height="20" fill="#5C5A52"/>
-  <text class="zh-s muted" x="776" y="332" font-size="12">基本关闭</text>
-
-  <!-- 06 -->
-  <text class="zh-s muted" x="952" y="160" font-size="11">06</text>
-  <text class="zh-s ink"   x="952" y="188" font-size="16">价格化</text>
-  <rect x="952" y="303" width="152" height="3" fill="#3A3934"/>
-  <text class="zh-s muted" x="952" y="332" font-size="12">关闭</text>
-
-  <text class="zh-s muted" x="72" y="368" font-size="13">热搜、发布会和媒体争论，大多出现在争议期之后。在那里找非共识，通常只能找到共识的晚期。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">判断的六种状态</title>
+<desc id="desc">可能跳过一个阶段，也可能回到争议。每个群体分别记录。</desc>
+<rect x="0" y="0" width="1200" height="380" fill="#eeeDE7"/>
+<rect x="0" y="0" width="1200" height="63" fill="#eeeDE7"/>
+<circle cx="51" cy="36" r="8" fill="#153F32"/>
+<text x="71" y="42" fill="#153F32" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="600" font-size="18" text-anchor="start" letter-spacing="1.1">六种状态</text>
+<text x="1154" y="42" fill="#4e5b53" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" font-size="17" text-anchor="end" letter-spacing="1.2">分别记录时点</text>
+<path d="M44 64L1156 64" fill="none" stroke="#172923" stroke-width="1.7"/>
+<path d="M44 217L1156 217" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M407 86L407 360" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<path d="M793 86L793 360" fill="none" stroke="#b6bcb1" stroke-width="1.5"/>
+<circle cx="61" cy="131" r="6" fill="#aa4c30"/>
+<text x="82" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">不可见</text>
+<text x="54" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">问过谁，记录了什么？</text>
+<circle cx="442" cy="131" r="6" fill="#aa4c30"/>
+<text x="463" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">边缘</text>
+<text x="435" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">谁愿意试第二次？</text>
+<circle cx="829" cy="131" r="6" fill="#aa4c30"/>
+<text x="850" y="142" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">争议</text>
+<text x="822" y="190" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">哪两种预测能分出高下？</text>
+<circle cx="61" cy="276" r="6" fill="#aa4c30"/>
+<text x="82" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">转折</text>
+<text x="54" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">变的是看法还是投入？</text>
+<circle cx="442" cy="276" r="6" fill="#aa4c30"/>
+<text x="463" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">共识</text>
+<text x="435" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">今天谁已经改口？</text>
+<circle cx="829" cy="276" r="6" fill="#aa4c30"/>
+<text x="850" y="287" fill="#153F32" font-family="'Iowan Old Style',Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','SimSun',serif" font-weight="700" font-size="33" text-anchor="start" letter-spacing="0">价格化或制度化</text>
+<text x="822" y="335" fill="#4e5b53" font-family="Inter,'Helvetica Neue',Arial,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-weight="500" font-size="23" text-anchor="start" letter-spacing="0">哪条预期写进了价格或规则？</text>
 </svg>
